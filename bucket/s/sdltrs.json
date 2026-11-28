@@ -5,28 +5,28 @@
         "cmd:%BIN% %ROM%",
         "screenshot:https://consolo.is.cc/images/emuDownloadCenter/hooks/sdltrs/emulator_screen_01.jpg"
     ],
-    "version": "1.2.35",
+    "version": "1.2.36",
     "description": "Tandy TRS-80 Model I/III/4/4P emulator",
     "homepage": "https://gitlab.com/jengun/sdltrs",
     "license": "BSD-2-Clause",
     "architecture": {
         "64bit": {
             "url": [
-                "https://gitlab.com/jengun/sdltrs/-/raw/1.2.35/bin/sdl2trs64.exe#/sdltrs.exe",
+                "https://gitlab.com/jengun/sdltrs/-/raw/1.2.36/bin/sdl2trs64.exe#/sdltrs.exe",
                 "https://github.com/libsdl-org/SDL/releases/download/release-2.32.10/SDL2-2.32.10-win32-x64.zip"
             ],
             "hash": [
-                "e38cd061b37040bf9aa785e385f6447e1530776c741a3681a35ea69f39137fee",
+                "1bae28eea8f21d5732c9965fadc65d8cd395cc96052fb29c2fca04993d88762a",
                 "6cf9706eefd0a4a06dc764007934d428afaf029fabdd408a9e646048c91e18fb"
             ]
         },
         "32bit": {
             "url": [
-                "https://gitlab.com/jengun/sdltrs/-/raw/1.2.35/bin/sdl2trs.exe#/sdltrs.exe",
+                "https://gitlab.com/jengun/sdltrs/-/raw/1.2.36/bin/sdl2trs.exe#/sdltrs.exe",
                 "https://github.com/libsdl-org/SDL/releases/download/release-2.32.10/SDL2-2.32.10-win32-x86.zip"
             ],
             "hash": [
-                "3e012a4bf6ff39305df5997e3284f7de5c31d73d915de5321b570e2287fa389d",
+                "8761333ef21dd7f95a9e8cad68fd29f8a8af2f0bcfe0080efe4ce28b56883022",
                 "d72b0728a315ab25ad43123b89baa2ab6fd7c335a43f737213685d29fd2aa4fe"
             ]
         }
