@@ -1,5 +1,5 @@
 {
-    "version": "1.2.40-8-g4a7b4a5",
+    "version": "1.2.40-12-g9bdf1df",
     "description": "Atari Lynx emulator, debugger and embedded MCP server (development version)",
     "homepage": "https://github.com/drhelius/Gearlynx",
     "license": "GPL-3.0-or-later",
@@ -9,12 +9,12 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://nightly.link/drhelius/Gearlynx/workflows/gearlynx/main/Gearlynx-1.2.40-8-g4a7b4a5-desktop-windows-x64.zip",
-            "hash": "28f4bf35490ea70537faf22e070904ca9aaddd684b5d4643151d9f8a1f5626b7"
+            "url": "https://nightly.link/drhelius/Gearlynx/workflows/gearlynx/main/Gearlynx-1.2.40-12-g9bdf1df-desktop-windows-x64.zip",
+            "hash": "dd59ac194b6f55e183f9e9c2379e17b6f97f0f52e3645c3ff8a5894f9028d7aa"
         },
         "arm64": {
-            "url": "https://nightly.link/drhelius/Gearlynx/workflows/gearlynx/main/Gearlynx-1.2.40-8-g4a7b4a5-desktop-windows-arm64.zip",
-            "hash": "b5da11c3acaf044f5556d8216cd1658bd6aca7427a7d726c41e7f6b9f1f2d6ea"
+            "url": "https://nightly.link/drhelius/Gearlynx/workflows/gearlynx/main/Gearlynx-1.2.40-12-g9bdf1df-desktop-windows-arm64.zip",
+            "hash": "30a8a885354345dfdbf74356ace5a3a463321a3b5fae525df16a420ce9bb991e"
         }
     },
     "pre_install": [
