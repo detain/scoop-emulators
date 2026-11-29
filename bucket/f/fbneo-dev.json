@@ -1,5 +1,5 @@
 {
-    "version": "5772-20261129-fffa021",
+    "version": "5774-20261129-606b39b",
     "description": "Emulator for arcade games and select consoles (development version)",
     "homepage": "https://github.com/finalburnneo/FBNeo",
     "license": {
@@ -9,7 +9,7 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/finalburnneo/FBNeo/releases/download/latest/windows-x86_64.zip",
-            "hash": "7112d1af82d08d9a53c1c57014fb88024bed082118702268d27bf2cd99a2b25f",
+            "hash": "b4c2b902a1b842b62b1af22aa289c3b1e7ddc57019286a077d44565e8740c19a",
             "bin": [
                 [
                     "fbneo64.exe",
@@ -25,7 +25,7 @@
         },
         "32bit": {
             "url": "https://github.com/finalburnneo/FBNeo/releases/download/latest/windows-x86_32.zip",
-            "hash": "69e649ce1f51f8e1ae4f431bb24c305c579aeb806a2a482e13d5bc45c249cef3",
+            "hash": "03a95c4bb302f31df993e0d35ccd287997b577df205b250c9f8851384f058a46",
             "bin": [
                 [
                     "fbneo.exe",
@@ -41,7 +41,7 @@
         },
         "arm64": {
             "url": "https://github.com/finalburnneo/FBNeo/releases/download/latest/windows-arm64.zip",
-            "hash": "4566cb62a9820bfe70893a08913caaa820dc0dd2797566db9ab6a7371eb64507",
+            "hash": "41bc009c40ef11760664227b3a476cd2358ee9a828e69acb9431f1573b254f49",
             "bin": [
                 [
                     "fbneoarm64.exe",
