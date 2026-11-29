@@ -1,5 +1,5 @@
 {
-    "version": "1.8.10",
+    "version": "1.8.10-1-g2f65f51",
     "description": "NEC PC Engine / TurboGrafx-16 / SuperGrafx / PCE CD-ROM2 emulator and debugger (development version)",
     "homepage": "https://github.com/drhelius/Geargrafx",
     "license": "GPL-3.0-or-later",
@@ -9,12 +9,12 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://nightly.link/drhelius/Geargrafx/workflows/geargrafx/main/Geargrafx-1.8.10-desktop-windows-x64.zip",
-            "hash": "e6d98e29c4211eee5dc08b60bfca258c0a09bc16b8368176fad78a33f6b4830d"
+            "url": "https://nightly.link/drhelius/Geargrafx/workflows/geargrafx/main/Geargrafx-1.8.10-1-g2f65f51-desktop-windows-x64.zip",
+            "hash": "908019a59952ec1b2f7692c013a1a9ba89694c4f519b68c6ef7f5b24646ed9b7"
         },
         "arm64": {
-            "url": "https://nightly.link/drhelius/Geargrafx/workflows/geargrafx/main/Geargrafx-1.8.10-desktop-windows-arm64.zip",
-            "hash": "e9561ad4b17d1edba7b20b187065ceafe0035d5d6be73a4e5697a3ed07b91b1f"
+            "url": "https://nightly.link/drhelius/Geargrafx/workflows/geargrafx/main/Geargrafx-1.8.10-1-g2f65f51-desktop-windows-arm64.zip",
+            "hash": "65ae928d916083922641483fd25f3ab3fcca52edaa94e444f2b60a75ac625ecd"
         }
     },
     "pre_install": [
