@@ -1,10 +1,10 @@
 {
-    "version": "0.15.0",
+    "version": "0.15.1",
     "description": "Nintendo Wii U frontend for Cemu with automatic setup and a Wii U-style home menu",
     "homepage": "https://github.com/Eryski/CosmoU",
     "license": "MIT",
-    "url": "https://github.com/Eryski/CosmoU/releases/download/v0.15.0/CosmoU-Windows-Portable-0.15.0.exe#/dl.7z",
-    "hash": "34f4faa5fc6a88d245342f0e9377a05c899247c1adb6051e38b50933f300ef3d",
+    "url": "https://github.com/Eryski/CosmoU/releases/download/v0.15.1/CosmoU-Windows-Portable-0.15.1.exe#/dl.7z",
+    "hash": "c3134d71d1c5db485ed7307d845682ffd9a74a7b13e3a409d8a1a0b1d499ae2a",
     "pre_install": [
         "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\" -Removal",
         "Remove-Item \"$dir\\`$PLUGINSDIR\" -Recurse -Force"
