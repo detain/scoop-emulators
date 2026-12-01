@@ -1,5 +1,5 @@
 {
-    "version": "20261130-g8961728",
+    "version": "20261201-g37189c9",
     "description": "Open-source engine for Heroes of Might and Magic III (development version)",
     "homepage": "https://vcmi.eu/",
     "license": "GPL-2.0-or-later",
@@ -10,16 +10,16 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://download.vcmi.eu/branch/develop/windows-zip-x64/VCMI-branch-develop-8961728.zip",
-            "hash": "788532d391a1ce767d3e002badfde5fe617368ccdc763cb9cf27cd40e8b85707"
+            "url": "https://download.vcmi.eu/branch/develop/windows-zip-x64/VCMI-branch-develop-37189c9.zip",
+            "hash": "fd0345ec9401a5602af0aaa889c5c4785feb6078291b4d6df1595b7add012a43"
         },
         "32bit": {
-            "url": "https://download.vcmi.eu/branch/develop/windows-zip-x86/VCMI-branch-develop-8961728.zip",
-            "hash": "44405a77a7329c4c9773dbb468596931e27eb135449bc9464026ba5c52679aad"
+            "url": "https://download.vcmi.eu/branch/develop/windows-zip-x86/VCMI-branch-develop-37189c9.zip",
+            "hash": "de6ec5eadc40b9e5431a0b6f4da88c8d8cd0b574bc78bbb09f197753ce83c727"
         },
         "arm64": {
-            "url": "https://download.vcmi.eu/branch/develop/windows-zip-arm64/VCMI-branch-develop-8961728.zip",
-            "hash": "40a8e081a5d32e03918352f8660db445dcb18868bcfb4a0a3104d242961214d9"
+            "url": "https://download.vcmi.eu/branch/develop/windows-zip-arm64/VCMI-branch-develop-37189c9.zip",
+            "hash": "c1a34cc1e13aefdd3c80df0c6f9bb7174c6bd1f277597845e3c2c7902855c7c0"
         }
     },
     "pre_install": [
