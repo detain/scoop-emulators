@@ -1,17 +1,17 @@
 {
-    "version": "2026.10.01",
+    "version": "2026.12.01",
     "description": "DOSBox-x is a branch of DOSBox. DOSBox emulates an Intel x86 PC, complete with sound, graphics, mouse, joystick, modem, etc., necessary for running many old MS-DOS games that simply cannot be run on modern PCs and operating systems, such as Microsoft Windows XP, Windows Vista, Linux and FreeBSD.",
     "homepage": "https://github.com/joncampbell123/dosbox-x",
     "license": "GPL-2.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/joncampbell123/dosbox-x/releases/download/dosbox-x-v2026.10.01/dosbox-x-vsbuild-win64-2026.10.01-portable.zip",
-            "hash": "3c50915e63aefe35777d65ebb4391a06b4a2c2342e4c75cbee6bbda4c6916e33",
+            "url": "https://github.com/joncampbell123/dosbox-x/releases/download/dosbox-x-v2026.12.01/dosbox-x-vsbuild-win64-2026.12.01-portable.zip",
+            "hash": "631ec7d088e60695bedf567b02d586fc0d8217b6b144588a3992064200141ab6",
             "extract_dir": "bin\\x64\\Release"
         },
         "32bit": {
-            "url": "https://github.com/joncampbell123/dosbox-x/releases/download/dosbox-x-v2026.10.01/dosbox-x-vsbuild-win32-2026.10.01-portable.zip",
-            "hash": "25724d9949cc28e97b7f1eea7d655908904212559eaa153a329688966b2370be",
+            "url": "https://github.com/joncampbell123/dosbox-x/releases/download/dosbox-x-v2026.12.01/dosbox-x-vsbuild-win32-2026.12.01-portable.zip",
+            "hash": "d30ab06d3bf1d60b07d8eb2f9624d80019725cdae2764185af6b5ebd210bcdc0",
             "extract_dir": "bin\\Win32\\Release"
         }
     },
