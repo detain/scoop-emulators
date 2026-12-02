@@ -1,5 +1,5 @@
 {
-    "version": "684-20261118-c7491a9",
+    "version": "687-20261202-b519e15",
     "description": "Sega Mega Drive/Genesis, 32X, Master System, Game Gear, SG-1000, ColecoVision, MSX and NES emulator written in Java (development version)",
     "homepage": "https://github.com/fedex81/helios",
     "license": "GPL-3.0-or-later",
@@ -10,8 +10,8 @@
     "suggest": {
         "Java Runtime Environment": "java/temurin-lts-jre"
     },
-    "url": "https://nightly.link/fedex81/helios/actions/runs/44389460097/helios-SNAPSHOT-c7491a9d73edc9ad0398dd8d77364e8001310d3f-684.zip",
-    "hash": "fc8e1b2075a645230160f8a7bdb6915946fd531a31d323922e82eee96d140959",
+    "url": "https://nightly.link/fedex81/helios/actions/runs/46953609460/helios-SNAPSHOT-b519e15ed2e35cfbf143599747a991cccfd494b6-687.zip",
+    "hash": "d230afb9ad0e6182ad1de2194792b30361acacd3515034259750bfa685672621",
     "pre_install": [
         "Get-ChildItem \"$dir\\helios-*.zip\" | ForEach-Object { Expand-ZipArchive $_.FullName \"$dir\" -Removal }",
         "$cmd = (Get-Content \"$dir\\launcher.bat\" | Where-Object { $_ -match '^java ' }) -replace '\"%1\"', '\"%ROM%\"'",
