@@ -1,12 +1,12 @@
 {
-    "version": "3639-20261124-12a7f18",
+    "version": "3653-20261202-ecd369f",
     "description": "Sega Dreamcast, Naomi, Naomi 2 and Atomiswave emulator (development version)",
     "homepage": "https://github.com/flyinghead/flycast",
     "license": "GPL-2.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://flycast-builds.s3.fr-par.scw.cloud/win/heads/master-12a7f18b81c0c7dc2e52c29b6615c7fe0d496ee5/flycast.zip",
-            "hash": "d9adf190c825fd6736363e343e9a1412253177e594c25874f13d9aeae40813e5"
+            "url": "https://flycast-builds.s3.fr-par.scw.cloud/win/heads/master-ecd369ff8dc5f41c450b88ef11bc0aed091bb064/flycast.zip",
+            "hash": "39db07e35751943d774bcea7bc050020a09e30564d233e1c4748c8172ebab665"
         }
     },
     "pre_install": "if (!(Test-Path \"$persist_dir\\emu.cfg\")) { New-Item -ItemType File \"$dir\\emu.cfg\" | Out-Null }",
