@@ -1,17 +1,17 @@
 {
-    "version": "3.9.27-4-g103beac",
+    "version": "3.9.27-7-g685eee0",
     "description": "Sega Master System / Game Gear / SG-1000 emulator and debugger (development version)",
     "homepage": "https://github.com/drhelius/Gearsystem",
     "license": "GPL-3.0-or-later",
     "notes": "Development builds come from GitHub Actions artifacts (via nightly.link), which expire after about 90 days.",
     "architecture": {
         "64bit": {
-            "url": "https://nightly.link/drhelius/Gearsystem/workflows/gearsystem/master/Gearsystem-3.9.27-4-g103beac-desktop-windows-x64.zip",
-            "hash": "a4f1af6a8a2580e69f999410b7d25847d8d5122b0834985735a616dae9e62c87"
+            "url": "https://nightly.link/drhelius/Gearsystem/workflows/gearsystem/master/Gearsystem-3.9.27-7-g685eee0-desktop-windows-x64.zip",
+            "hash": "11fa2c122b52a56c2f8936572844d15a0c66f1959060c39fd5bdf4b627b2d32f"
         },
         "arm64": {
-            "url": "https://nightly.link/drhelius/Gearsystem/workflows/gearsystem/master/Gearsystem-3.9.27-4-g103beac-desktop-windows-arm64.zip",
-            "hash": "57a38833ebe1d69a67961efe3e91c56c580911e6ff9d28314651950c9be564d8"
+            "url": "https://nightly.link/drhelius/Gearsystem/workflows/gearsystem/master/Gearsystem-3.9.27-7-g685eee0-desktop-windows-arm64.zip",
+            "hash": "11c68d11a62fdfa7fd0e8e5d5a8546a86e4b014c8173d50eaf3ca763b499d033"
         }
     },
     "pre_install": [
