@@ -1,5 +1,5 @@
 {
-    "version": "67-20261202-2378ac8",
+    "version": "69-20261204-e18a168",
     "description": "Sony PlayStation 2 emulator (development version)",
     "homepage": "https://github.com/allkern/iris",
     "license": "MIT",
@@ -10,11 +10,11 @@
     "architecture": {
         "64bit": {
             "url": "https://nightly.link/allkern/iris/workflows/build/dev/iris-latest-windows-amd64.zip",
-            "hash": "389ea065eeea447eb88fd3416310342cc77f5fc190aafa21b7cad7561623496a"
+            "hash": "02d019372c1ef5e11fbd3e8218afe69e1d6c8d3fc7c89db62cbddafccf0144ec"
         },
         "arm64": {
             "url": "https://nightly.link/allkern/iris/workflows/build/dev/iris-latest-windows-arm64.zip",
-            "hash": "2aee5ecfee9041de54b5981fedec2cb0668780b999ee625be00892ba278e413e"
+            "hash": "6202d0de51a344d006bd2db5647e3a857b4c6e658b6ea05f71ecdd3d3b77804d"
         }
     },
     "bin": [
