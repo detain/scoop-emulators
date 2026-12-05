@@ -1,16 +1,16 @@
 {
-    "version": "1.5.0",
+    "version": "1.5.2",
     "description": "Nintendo NES, NEC PC Engine and Sega Mega Drive emulator built with Flutter",
     "homepage": "https://reki2000.github.io/fnesemu/",
     "license": "Unknown",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/reki2000/fnesemu/releases/download/v1.5.0/fnesemu-1.5.0-windows-x64.zip",
-            "hash": "e02422e1e8150342dd68bc650c09a4c54a915635f66be0775648f97fd89687bf"
+            "url": "https://github.com/reki2000/fnesemu/releases/download/v1.5.2/fnesemu-1.5.2-windows-x64.zip",
+            "hash": "fb4e1d66fb5d7bc5b936c2e76ca75e58eed0e3225d9458d5adaeac2d27223515"
         },
         "arm64": {
-            "url": "https://github.com/reki2000/fnesemu/releases/download/v1.5.0/fnesemu-1.5.0-windows-arm64.zip",
-            "hash": "8560e5c4b0b24c8d9ebaba4fa5ff16de6e604a41e5743b7df78079057fd7b9ec"
+            "url": "https://github.com/reki2000/fnesemu/releases/download/v1.5.2/fnesemu-1.5.2-windows-arm64.zip",
+            "hash": "c1250454294d448bd8d604e1d7d547e4b63fdc37a0b4378ea553cee644edb45f"
         }
     },
     "bin": "fnesemu.exe",
