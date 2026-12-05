@@ -1,17 +1,17 @@
 {
-    "version": "1.2.0",
+    "version": "1.3.0",
     "description": "Sega Saturn emulator",
     "homepage": "https://github.com/user-none/erings",
     "license": "GPL-3.0-only",
     "notes": "A built-in HLE BIOS is used by default; a real Saturn BIOS (USA or Japan) is optional.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/user-none/erings/releases/download/v1.2.0/erings-1.2.0-windows-amd64.zip",
-            "hash": "c9fef2496e60563ed956f6b2f16d21d14722687ee88d817e28cf655e746ccde8"
+            "url": "https://github.com/user-none/erings/releases/download/v1.3.0/erings-1.3.0-windows-amd64.zip",
+            "hash": "f04810c5d6a032426959b5999edb291a3ab29c52a1dd01302b8e1d820df65c8c"
         },
         "arm64": {
-            "url": "https://github.com/user-none/erings/releases/download/v1.2.0/erings-1.2.0-windows-arm64.zip",
-            "hash": "3dc76db1d8806bc2692b26ce10560d002611a419a5f0d6e14b464b6019895466"
+            "url": "https://github.com/user-none/erings/releases/download/v1.3.0/erings-1.3.0-windows-arm64.zip",
+            "hash": "084799dbf813f2e9aa92064e65ab775e241e04a218c384c302abff4e4fdff9d4"
         }
     },
     "bin": "erings.exe",
