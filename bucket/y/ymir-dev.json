@@ -1,5 +1,5 @@
 {
-    "version": "0.4.2-20261205-d9d9da24",
+    "version": "0.4.2-20261206-0159aa26",
     "description": "Sega Saturn emulator (development version)",
     "homepage": "https://github.com/ymir-emu/Ymir",
     "license": "GPL-3.0-only",
@@ -9,12 +9,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ymir-emu/Ymir/releases/download/latest-nightly/ymir-windows-x86_64-AVX2-v0.4.2-dev_d9d9da24.zip",
-            "hash": "b9903316c32829015af831830abccf0dfaeb21823ed0ce4295d8218f337bfcd1"
+            "url": "https://github.com/ymir-emu/Ymir/releases/download/latest-nightly/ymir-windows-x86_64-AVX2-v0.4.2-dev_0159aa26.zip",
+            "hash": "9cd466a3cb32b6926640b493c640bebc28b562b6a5bd0b33199fad13930b4343"
         },
         "arm64": {
-            "url": "https://github.com/ymir-emu/Ymir/releases/download/latest-nightly/ymir-windows-ARM64-v0.4.2-dev_d9d9da24.zip",
-            "hash": "35c6a35a400e84dcff486dd78b40c9a2147b027fec723fdedbdcd18c18fe0ea0"
+            "url": "https://github.com/ymir-emu/Ymir/releases/download/latest-nightly/ymir-windows-ARM64-v0.4.2-dev_0159aa26.zip",
+            "hash": "2597fb4e5c3f7806e70f44c29098030c581cc7c787ee4104e20c0f9ce14340c2"
         }
     },
     "pre_install": [
