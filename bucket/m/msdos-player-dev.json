@@ -1,5 +1,5 @@
 {
-    "version": "194-20261130-8f5215f",
+    "version": "205-20261207-5e77d13",
     "description": "MS-DOS emulator for running 16-bit DOS command-line programs on 64-bit Windows (development version)",
     "homepage": "http://takeda-toshiya.my.coocan.jp/msdos/index.html",
     "license": "Unknown",
@@ -7,8 +7,8 @@
         "Development builds come from GitHub Actions artifacts of cracyc/msdos-player (branch vt, via nightly.link), which expire about 90 days after the build.",
         "msdos-dev runs the i486 build; msdos-i386-dev, msdos-i286-dev, msdos-v30-dev and msdos-i86-dev run the other CPU builds."
     ],
-    "url": "https://nightly.link/cracyc/msdos-player/actions/runs/46331083610/mingw.zip",
-    "hash": "edd08b90676433d7fb4bddc2d2d5c140a32a7cf2f93cdc5634c7b8821f308980",
+    "url": "https://nightly.link/cracyc/msdos-player/actions/runs/47749915664/mingw.zip",
+    "hash": "5ce75b7e40861c8411d1bc413643468aeacb7b51f68b8bf71ba3daa19f28ca7a",
     "bin": [
         [
             "msdos_i486.exe",
