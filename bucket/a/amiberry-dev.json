@@ -1,5 +1,5 @@
 {
-    "version": "5811-20261207-1366df4",
+    "version": "5829-20261208-85c43b9",
     "description": "Commodore Amiga emulator based on WinUAE (development version)",
     "homepage": "https://amiberry.com/",
     "license": "GPL-3.0-only",
@@ -10,11 +10,11 @@
     "architecture": {
         "64bit": {
             "url": "https://nightly.link/BlitterStudio/amiberry/workflows/c-cpp/master/amiberry-windows-x64.zip",
-            "hash": "7f95fc5491c8d8e7ef0f7b6c3ce5037edc867da8c31b9796dccc51b8cbafae78"
+            "hash": "2a379b09e4bf48eb5cd0e2095ba332e5fee057ebe7051be9468edc44c49996fb"
         },
         "arm64": {
             "url": "https://nightly.link/BlitterStudio/amiberry/workflows/c-cpp/master/amiberry-windows-arm64.zip",
-            "hash": "8801f31622867b1a2bbcae508f2876301fd3797f346300aa30cb68148761e518"
+            "hash": "5a24121f3acfd37c50a4d0dd79139233379f71f79dc763a2ef60300a004ad4f8"
         }
     },
     "pre_install": [
