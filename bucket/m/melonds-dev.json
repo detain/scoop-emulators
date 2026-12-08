@@ -1,5 +1,5 @@
 {
-    "version": "3569-20261203-8818c4f",
+    "version": "3570-20261207-7a2b317",
     "description": "Nintendo DS emulator (development version)",
     "homepage": "https://melonds.kuribo64.net/",
     "license": "GPL-3.0-only",
@@ -9,12 +9,12 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://nightly.link/melonDS-emu/melonDS/actions/runs/47025225777/melonDS-windows-x86_64.zip",
-            "hash": "8de9ef35fba47d3242987cd302323fa3cd022b7b803c0a0aa9e874c538847cb0"
+            "url": "https://nightly.link/melonDS-emu/melonDS/actions/runs/47930727186/melonDS-windows-x86_64.zip",
+            "hash": "8be5d6594ab3a83907a8faddb6ee6c9696c284a4bcdf88029e519cfbdcd92885"
         },
         "arm64": {
-            "url": "https://nightly.link/melonDS-emu/melonDS/actions/runs/47025225777/melonDS-windows-arm64.zip",
-            "hash": "f00bd9c96b05134822915166d5797175d45f0f6a655f8cf09abeaf1e7fc1a91c"
+            "url": "https://nightly.link/melonDS-emu/melonDS/actions/runs/47930727186/melonDS-windows-arm64.zip",
+            "hash": "2f0e797dfa41a937c0acc6b525877d5de37acdb695725d98444d4080463630f1"
         }
     },
     "installer": {
