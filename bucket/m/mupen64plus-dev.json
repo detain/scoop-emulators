@@ -6,7 +6,7 @@
         "logo:https://consolo.is.cc/images/emuDownloadCenter/hooks/mupen64plus/emulator_logo.png",
         "screenshot:https://consolo.is.cc/images/emuDownloadCenter/hooks/mupen64plus/emulator_screen_01.jpg"
     ],
-    "version": "20261121-ga9ca8ec",
+    "version": "20261207-geb40331",
     "description": "Nintendo 64 emulator (development version)",
     "homepage": "https://mupen64plus.org",
     "license": "GPL-2.0-or-later",
@@ -14,7 +14,7 @@
     "architecture": {
         "64bit": {
             "url": [
-                "https://github.com/mupen64plus/mupen64plus-core/releases/download/nightly-build/mupen64plus-core-msvc-x64-ga9ca8ec.zip",
+                "https://github.com/mupen64plus/mupen64plus-core/releases/download/nightly-build/mupen64plus-core-msvc-x64-geb40331.zip",
                 "https://github.com/mupen64plus/mupen64plus-ui-console/releases/download/nightly-build/mupen64plus-ui-console-msvc-x64-gc8ac486.zip",
                 "https://github.com/mupen64plus/mupen64plus-audio-sdl/releases/download/nightly-build/mupen64plus-audio-sdl-msvc-x64-g9fbc24c.zip",
                 "https://github.com/mupen64plus/mupen64plus-input-sdl/releases/download/nightly-build/mupen64plus-input-sdl-msvc-x64-g842c39e.zip",
@@ -23,7 +23,7 @@
                 "https://github.com/mupen64plus/mupen64plus-video-glide64mk2/releases/download/nightly-build/mupen64plus-video-glide64mk2-msvc-x64-g3d32324.zip"
             ],
             "hash": [
-                "74893c7e04abacbb4f9c909f6c65ff75bcef9df689c8ca5826b79eb44c06fe32",
+                "554eb0f495a6dac1f6c7d545ca53824b5d4c354358d356144e9fa51609f5708d",
                 "25241b67676beb5b25b1bed5cadde5c07b7bd9a64c3d79a3122ff6a29fddb000",
                 "df6f119f99c19693719dfd4245bd2e2c648c28f53178e7567173c291ac42d6e6",
                 "7bb991d5fabeeaf37ed67845821565f0686205604ee7b549ecbdfa828ee29cf8",
@@ -34,7 +34,7 @@
         },
         "32bit": {
             "url": [
-                "https://github.com/mupen64plus/mupen64plus-core/releases/download/nightly-build/mupen64plus-core-msvc-x86-ga9ca8ec.zip",
+                "https://github.com/mupen64plus/mupen64plus-core/releases/download/nightly-build/mupen64plus-core-msvc-x86-geb40331.zip",
                 "https://github.com/mupen64plus/mupen64plus-ui-console/releases/download/nightly-build/mupen64plus-ui-console-msvc-x86-gc8ac486.zip",
                 "https://github.com/mupen64plus/mupen64plus-audio-sdl/releases/download/nightly-build/mupen64plus-audio-sdl-msvc-x86-g9fbc24c.zip",
                 "https://github.com/mupen64plus/mupen64plus-input-sdl/releases/download/nightly-build/mupen64plus-input-sdl-msvc-x86-g842c39e.zip",
@@ -43,7 +43,7 @@
                 "https://github.com/mupen64plus/mupen64plus-video-glide64mk2/releases/download/nightly-build/mupen64plus-video-glide64mk2-msvc-x86-g3d32324.zip"
             ],
             "hash": [
-                "8f8ccfdab2a234f466a3a3147292140d05fb9de3d4168a499563579525718da6",
+                "4b5717b8907bd69c07b0a0487c5c164db42bf4b19eebd049ee67980b4201eba1",
                 "27344eeabbc6b7422d5023fb370ce7fee0be8003b77bcee8073dfb94d90bb4b0",
                 "edd3ebcfa8db3c6ddfded3d47ea83e21ae137a42c5609c734112335d214807a9",
                 "f3c15e323df2d2d1df1712188a9fab608f78f613ae61d1d942f421675eb35fa4",
