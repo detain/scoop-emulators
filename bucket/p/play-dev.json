@@ -1,16 +1,16 @@
 {
-    "version": "20261026-1f272327",
+    "version": "20261207-c15873b5",
     "description": "Sony PlayStation 2 emulator (development version)",
     "homepage": "https://purei.org/",
     "license": "BSD-2-Clause",
     "architecture": {
         "32bit": {
-            "url": "https://s3.us-east-2.amazonaws.com/playbuilds/1f272327/Play-x86-32.exe#/dl.7z",
-            "hash": "1b07b922130e619b215d9991c51861c843c2c9c945f969c82c2c8a9a0099851c"
+            "url": "https://s3.us-east-2.amazonaws.com/playbuilds/c15873b5/Play-x86-32.exe#/dl.7z",
+            "hash": "812ebd4001a8ec96472866755a5591ee4b921b48ce4fcb1a568f5dd993609ac3"
         },
         "64bit": {
-            "url": "https://s3.us-east-2.amazonaws.com/playbuilds/1f272327/Play-x86-64.exe#/dl.7z",
-            "hash": "0e32432b9dca5954d89703feafb2f059353498212ea42810d4f824a20e2cc40e"
+            "url": "https://s3.us-east-2.amazonaws.com/playbuilds/c15873b5/Play-x86-64.exe#/dl.7z",
+            "hash": "19bbe97d7625fb36f48cf33115d6d010dec98681cacc598b7a8b5c9d4622abc6"
         }
     },
     "post_install": "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\uninstall.exe\" -Recurse -Force -ErrorAction SilentlyContinue",
