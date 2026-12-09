@@ -6,7 +6,7 @@
         "logo:https://consolo.is.cc/images/emuDownloadCenter/hooks/mupen64plus/emulator_logo.png",
         "screenshot:https://consolo.is.cc/images/emuDownloadCenter/hooks/mupen64plus/emulator_screen_01.jpg"
     ],
-    "version": "20261207-geb40331",
+    "version": "20261209-geb40331",
     "description": "Nintendo 64 emulator (development version)",
     "homepage": "https://mupen64plus.org",
     "license": "GPL-2.0-or-later",
@@ -15,41 +15,41 @@
         "64bit": {
             "url": [
                 "https://github.com/mupen64plus/mupen64plus-core/releases/download/nightly-build/mupen64plus-core-msvc-x64-geb40331.zip",
-                "https://github.com/mupen64plus/mupen64plus-ui-console/releases/download/nightly-build/mupen64plus-ui-console-msvc-x64-gc8ac486.zip",
-                "https://github.com/mupen64plus/mupen64plus-audio-sdl/releases/download/nightly-build/mupen64plus-audio-sdl-msvc-x64-g9fbc24c.zip",
-                "https://github.com/mupen64plus/mupen64plus-input-sdl/releases/download/nightly-build/mupen64plus-input-sdl-msvc-x64-g842c39e.zip",
-                "https://github.com/mupen64plus/mupen64plus-rsp-hle/releases/download/nightly-build/mupen64plus-rsp-hle-msvc-x64-g4cdc305.zip",
-                "https://github.com/mupen64plus/mupen64plus-video-rice/releases/download/nightly-build/mupen64plus-video-rice-msvc-x64-g19c72e6.zip",
-                "https://github.com/mupen64plus/mupen64plus-video-glide64mk2/releases/download/nightly-build/mupen64plus-video-glide64mk2-msvc-x64-g3d32324.zip"
+                "https://github.com/mupen64plus/mupen64plus-ui-console/releases/download/nightly-build/mupen64plus-ui-console-msvc-x64-g5392682.zip",
+                "https://github.com/mupen64plus/mupen64plus-audio-sdl/releases/download/nightly-build/mupen64plus-audio-sdl-msvc-x64-g2622ef7.zip",
+                "https://github.com/mupen64plus/mupen64plus-input-sdl/releases/download/nightly-build/mupen64plus-input-sdl-msvc-x64-g744d5c0.zip",
+                "https://github.com/mupen64plus/mupen64plus-rsp-hle/releases/download/nightly-build/mupen64plus-rsp-hle-msvc-x64-gca44fa3.zip",
+                "https://github.com/mupen64plus/mupen64plus-video-rice/releases/download/nightly-build/mupen64plus-video-rice-msvc-x64-gd59b63b.zip",
+                "https://github.com/mupen64plus/mupen64plus-video-glide64mk2/releases/download/nightly-build/mupen64plus-video-glide64mk2-msvc-x64-g8eef889.zip"
             ],
             "hash": [
                 "554eb0f495a6dac1f6c7d545ca53824b5d4c354358d356144e9fa51609f5708d",
-                "25241b67676beb5b25b1bed5cadde5c07b7bd9a64c3d79a3122ff6a29fddb000",
-                "df6f119f99c19693719dfd4245bd2e2c648c28f53178e7567173c291ac42d6e6",
-                "7bb991d5fabeeaf37ed67845821565f0686205604ee7b549ecbdfa828ee29cf8",
-                "bb7d5bc2a8e63ee92d4d3b17cd36730a092db0c5f139e564d13a781961867014",
-                "1abe300e8b70c2a8a0e676bae84a0c75b474b39fe8b9a7f3e217cb95bae52470",
-                "6f183b5d3169afa3c07288aac5b5c480010f88e5f2bee445eb6097eea0ecf901"
+                "ab5f8e3715882b01ebcc82ff2e07832a6bc176e275303851501f174ae4d6a8e1",
+                "6af5368789ade59fa8152fdbd7776fad67a720e1b4c0a715492ab8eee45a790f",
+                "aa8905220b578b94cc931ac94a0ba0d697ca4455b04127cb73211c2789ef53e9",
+                "0c354c5eeeb05b3870e960b0b7218f95e1390fe6a3a984225c5b654ecef67187",
+                "3f93390f04e5bcb802d67824bf84a6baced0c09793267eaedacf04f72e8be094",
+                "072de8cda0747196bf27fc410babaa99a9ed00a2c43465dee29686479cc4d0db"
             ]
         },
         "32bit": {
             "url": [
                 "https://github.com/mupen64plus/mupen64plus-core/releases/download/nightly-build/mupen64plus-core-msvc-x86-geb40331.zip",
-                "https://github.com/mupen64plus/mupen64plus-ui-console/releases/download/nightly-build/mupen64plus-ui-console-msvc-x86-gc8ac486.zip",
-                "https://github.com/mupen64plus/mupen64plus-audio-sdl/releases/download/nightly-build/mupen64plus-audio-sdl-msvc-x86-g9fbc24c.zip",
-                "https://github.com/mupen64plus/mupen64plus-input-sdl/releases/download/nightly-build/mupen64plus-input-sdl-msvc-x86-g842c39e.zip",
-                "https://github.com/mupen64plus/mupen64plus-rsp-hle/releases/download/nightly-build/mupen64plus-rsp-hle-msvc-x86-g4cdc305.zip",
-                "https://github.com/mupen64plus/mupen64plus-video-rice/releases/download/nightly-build/mupen64plus-video-rice-msvc-x86-g19c72e6.zip",
-                "https://github.com/mupen64plus/mupen64plus-video-glide64mk2/releases/download/nightly-build/mupen64plus-video-glide64mk2-msvc-x86-g3d32324.zip"
+                "https://github.com/mupen64plus/mupen64plus-ui-console/releases/download/nightly-build/mupen64plus-ui-console-msvc-x86-g5392682.zip",
+                "https://github.com/mupen64plus/mupen64plus-audio-sdl/releases/download/nightly-build/mupen64plus-audio-sdl-msvc-x86-g2622ef7.zip",
+                "https://github.com/mupen64plus/mupen64plus-input-sdl/releases/download/nightly-build/mupen64plus-input-sdl-msvc-x86-g744d5c0.zip",
+                "https://github.com/mupen64plus/mupen64plus-rsp-hle/releases/download/nightly-build/mupen64plus-rsp-hle-msvc-x86-gca44fa3.zip",
+                "https://github.com/mupen64plus/mupen64plus-video-rice/releases/download/nightly-build/mupen64plus-video-rice-msvc-x86-gd59b63b.zip",
+                "https://github.com/mupen64plus/mupen64plus-video-glide64mk2/releases/download/nightly-build/mupen64plus-video-glide64mk2-msvc-x86-g8eef889.zip"
             ],
             "hash": [
                 "4b5717b8907bd69c07b0a0487c5c164db42bf4b19eebd049ee67980b4201eba1",
-                "27344eeabbc6b7422d5023fb370ce7fee0be8003b77bcee8073dfb94d90bb4b0",
-                "edd3ebcfa8db3c6ddfded3d47ea83e21ae137a42c5609c734112335d214807a9",
-                "f3c15e323df2d2d1df1712188a9fab608f78f613ae61d1d942f421675eb35fa4",
-                "06b4bbedb750164be90d5e5324f94c4f5a0980db9c6fbb8d68d4a19d2562ba33",
-                "73dd66c287c053cf9a8c46137575a54b2caab1645da839e18ff62cba3c2cf701",
-                "ba9ad3670ea76062f78c19e41268b1316b043b53241b3648c8aa8dc85b9d62c9"
+                "6cbb1a03af7a83941eb639c54b6e53e5ce66f65eb28a1d5841c96e231268789f",
+                "a3efc2e7a37ac823be1348f93c452164b1b2594ac2134aff596578b25b1327d1",
+                "7eac1e7b6276a2c0f42c97e17665a874315808abd7b866ad65ee0e8cf63c3eec",
+                "4edc7a172ceb1995fac130f4a35d795aaa4ec33943a4f2a278db8acad7dccd36",
+                "8f301c3a4142e7f77d016eeb38031ccfdf5457b4f0a2d65aeeeb9b91ea2bf321",
+                "87a79fe58f0f875f97cff7f4fb6551d67f48101ee682970e0714ab5d5df47104"
             ]
         }
     },
