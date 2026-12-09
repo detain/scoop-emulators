@@ -1,5 +1,5 @@
 {
-    "version": "20261111-gf929cbd",
+    "version": "20261208-g6777472",
     "description": "Nintendo DS/DSi emulator, a melonDS fork with built-in RetroAchievements support (development version)",
     "homepage": "https://github.com/ppkkkkk/melonRA",
     "license": "GPL-3.0-or-later",
@@ -10,11 +10,11 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/ppkkkkk/melonRA/releases/download/nightly/melonRA-windows-x86_64.zip",
-            "hash": "8408ae1ee22f4e1252b126ba1cbe661c55db2b7b4ca0b1eb57499555216eb26c"
+            "hash": "7d6196ee26e1aa7159f0aca666dd4e4f3d659d895b32c67237e6fbb1d6b5f26c"
         },
         "arm64": {
             "url": "https://github.com/ppkkkkk/melonRA/releases/download/nightly/melonRA-windows-arm64.zip",
-            "hash": "bf31b0db606b6d478c0babe77116ae440ec91b882c6365fc385efdb051dfa9c7"
+            "hash": "936e1bee58c80c855b76ba6995dabff64e92cdce65ddcbcd541a2b3e9844c0f5"
         }
     },
     "bin": [
