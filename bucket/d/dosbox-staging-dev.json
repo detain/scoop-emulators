@@ -1,11 +1,11 @@
 {
-    "version": "0.84.0-alpha-d0618",
+    "version": "0.84.0-alpha-f8b52",
     "description": "Modernized DOSBox fork: MS-DOS / x86 PC emulator (development version)",
     "homepage": "https://github.com/dosbox-staging/dosbox-staging",
     "license": "GPL-2.0-or-later",
     "notes": "For config file examples, see: https://github.com/dosbox-staging/dosbox-staging/wiki/Config-file-examples",
-    "url": "https://github.com/dosbox-staging/dosbox-staging/releases/download/dev-latest/dosbox-staging-windows-x64-0.84.0-alpha-d0618.zip",
-    "hash": "603a8e4b733a39056b30cbf39a84a5967ebcc7f98c8b1e6f5c4ea7c9eb2f02e4",
+    "url": "https://github.com/dosbox-staging/dosbox-staging/releases/download/dev-latest/dosbox-staging-windows-x64-0.84.0-alpha-f8b52.zip",
+    "hash": "14dba190e717f964b79ff20a73394d289977bcd26db1b05564cfeab4de79e10c",
     "pre_install": [
         "if (!(Test-Path \"$persist_dir\\dosbox-staging.conf\")) {",
         "    New-Item \"$dir\\dosbox-staging.conf\" -Type File | Out-Null",
