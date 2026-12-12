@@ -1,5 +1,5 @@
 {
-    "version": "20261210-a5ddb07dd1",
+    "version": "20261211-e8b3df9b62",
     "description": "Nintendo Switch emulator (Yuzu fork) (development version)",
     "homepage": "https://eden-emu.dev/",
     "license": "GPL-3.0-or-later",
@@ -13,12 +13,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://nightly.eden-emu.dev/v1796886898.a5ddb07dd1/Eden-Windows-a5ddb07dd1-amd64-msvc-standard.zip",
-            "hash": "5aed469bc448ce1dcbaff0cfab477582256327acdcc9650361ccf23e34500e60"
+            "url": "https://nightly.eden-emu.dev/v1796978801.e8b3df9b62/Eden-Windows-e8b3df9b62-amd64-msvc-standard.zip",
+            "hash": "3336943b7b5cdec8d0ece7c62fc8426a8310bd9be7678a86be1d857e36c3eb83"
         },
         "arm64": {
-            "url": "https://nightly.eden-emu.dev/v1796886898.a5ddb07dd1/Eden-Windows-a5ddb07dd1-arm64-clang-standard.zip",
-            "hash": "cb6fbb1537c4b06ac4633c5ff87d4b506bd86f9dfaf6026177173311722f8ded"
+            "url": "https://nightly.eden-emu.dev/v1796978801.e8b3df9b62/Eden-Windows-e8b3df9b62-arm64-clang-standard.zip",
+            "hash": "f677d6bcbaa921a8115e44ac9c495dc8c435cbed5a59331cbb175c6c7e1870e1"
         }
     },
     "bin": [
