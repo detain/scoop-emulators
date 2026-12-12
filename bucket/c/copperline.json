@@ -1,19 +1,19 @@
 {
-    "version": "1.3.0",
+    "version": "1.4.0",
     "description": "Commodore Amiga (OCS/ECS/AGA) cycle-driven emulator written in Rust",
     "homepage": "https://github.com/CopperlineHQ/Copperline",
     "license": "GPL-3.0-or-later",
     "notes": "Boots the bundled AROS Kickstart replacement by default. Settings and quick-saves are kept in %USERPROFILE%\\Documents\\Copperline.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/CopperlineHQ/Copperline/releases/download/v1.3.0/Copperline-1.3.0-win-x64.zip",
-            "hash": "6d91e7b21de79ff6bf0e2f2c5d3891b078c60ec6752b90019ec81da3a0993747",
-            "extract_dir": "Copperline-1.3.0-win-x64"
+            "url": "https://github.com/CopperlineHQ/Copperline/releases/download/v1.4.0/Copperline-1.4.0-win-x64.zip",
+            "hash": "bfb70ffef292ba3ac291047e83be90decea9f092fe5fcb7c170e64f50a3da64f",
+            "extract_dir": "Copperline-1.4.0-win-x64"
         },
         "arm64": {
-            "url": "https://github.com/CopperlineHQ/Copperline/releases/download/v1.3.0/Copperline-1.3.0-win-arm64.zip",
-            "hash": "ff22194c5188be5a1a0aaf1e44b71d19878e047124937d5917dc88978e1d31a1",
-            "extract_dir": "Copperline-1.3.0-win-arm64"
+            "url": "https://github.com/CopperlineHQ/Copperline/releases/download/v1.4.0/Copperline-1.4.0-win-arm64.zip",
+            "hash": "f4f41bf5bc63cd1a2fa8b25a294e1a0e5d3d54dcfb44878030fe6da8cc7ae9cd",
+            "extract_dir": "Copperline-1.4.0-win-arm64"
         }
     },
     "bin": [
