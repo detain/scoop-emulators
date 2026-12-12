@@ -1,5 +1,5 @@
 {
-    "version": "0.2.22",
+    "version": "0.3.0",
     "description": "Sony PlayStation 2 emulator fork for Namco System 246/256 arcade boards",
     "homepage": "https://ps2homebrew-arcade.github.io/pcsx2x6/",
     "license": "GPL-3.0-or-later",
@@ -10,8 +10,8 @@
     "suggest": {
         "Microsoft Visual C++ Runtime 2022": "extras/vcredist2022"
     },
-    "url": "https://github.com/PS2Homebrew-arcade/pcsx2x6/releases/download/v0.2.22/pcsx2x6-v0.2.22-windows-x64-Qt.7z",
-    "hash": "d14798a4766d0c3be78c705bcbd47b98341a987954af066d99f52344e38c539f",
+    "url": "https://github.com/PS2Homebrew-arcade/pcsx2x6/releases/download/v0.3.0/pcsx2x6-v0.3.0-windows-x64-Qt.7z",
+    "hash": "259c39d198b0bd9ae0fce66a0e40d69ce998ce69bf2bd8aab58d4a819cc010e6",
     "pre_install": [
         "if (!(Test-Path \"$persist_dir\\portable.txt\")) {",
         "    New-Item \"$dir\\portable.txt\" -Type File | Out-Null",
