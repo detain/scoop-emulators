@@ -1,12 +1,12 @@
 {
-    "version": "2264-124d1c5c",
+    "version": "2271-6dd521d3",
     "description": "Nintendo NES and Famicom emulator",
     "homepage": "http://www.fceux.com",
     "license": "GPL-2.0-only",
     "architecture": {
         "32bit": {
             "url": "https://github.com/TASEmulators/fceux/releases/download/interim-build/fceux-win32.zip",
-            "hash": "b762f89630963a99e83830c4fcb8544699f2623a2aea0f27098bbc51ec541962",
+            "hash": "f79564a64895273210b4417d6e507deee9dc46dfa7ea5455b66272ff1e373755",
             "bin": [
                 [
                     "fceux.exe",
@@ -22,7 +22,7 @@
         },
         "64bit": {
             "url": "https://github.com/TASEmulators/fceux/releases/download/interim-build/fceux-win64.zip",
-            "hash": "e3887a95d7f04de78b536cab98688e8ef1ef4b8a2ceea8d2198b1caa5a1bcfea",
+            "hash": "0e72b1227e16e17263ffe4816e446e3b022452d311135fd9b24df245dfadd45d",
             "bin": [
                 [
                     "fceux64.exe",
