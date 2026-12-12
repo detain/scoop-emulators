@@ -1,5 +1,5 @@
 {
-    "version": "20261021-g8255d5e",
+    "version": "20261212-g4c6aba1",
     "description": "Nintendo GameCube and Wii emulator and debugger written in Rust (development version)",
     "homepage": "https://github.com/ioncodes/gecko",
     "license": "GPL-3.0-only",
@@ -10,11 +10,11 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/ioncodes/gecko/releases/download/nightly/gecko-windows-x86_64.zip",
-            "hash": "0089f2428657f007be661b9a464ae1f5e042ef53f5e4eff84b4d2ac762838482"
+            "hash": "038a20fd5a12afed74cd107e3f6d0db4559c8cd521eb9926f3a32597ebbc3c53"
         },
         "arm64": {
             "url": "https://github.com/ioncodes/gecko/releases/download/nightly/gecko-windows-arm64.zip",
-            "hash": "d0cf815298167109ad44b9725d572294919b064cd67262b6db555388c4944a62"
+            "hash": "ce2a97258ad51ba1066d00f5f255a6add4dd047a704e7684ae171bdb22e59c71"
         }
     },
     "bin": [
