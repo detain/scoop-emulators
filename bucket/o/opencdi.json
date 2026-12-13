@@ -1,5 +1,5 @@
 {
-    "version": "0.4.4",
+    "version": "0.4.5",
     "description": "Philips CD-i emulator written in Rust (standalone and libretro core)",
     "homepage": "https://github.com/sigsantilio/opencdi",
     "license": "MIT",
@@ -7,8 +7,8 @@
         "OpenCDi requires a Philips CD-i BIOS (e.g. cdi220b.rom or cdimono1.zip).",
         "Place the BIOS files in $persist_dir\\bios"
     ],
-    "url": "https://github.com/sigsantilio/opencdi/releases/download/v0.4.4/opencdi-v0.4.4-windows-x64.zip",
-    "hash": "bccf63158a4348b7c013fbc186afc636c9903d9b73f20a29f1809c6db3a0068c",
+    "url": "https://github.com/sigsantilio/opencdi/releases/download/v0.4.5/opencdi-v0.4.5-windows-x64.zip",
+    "hash": "74487c33fa8f022082d087d8ad308d97e1962b6b732ba5a493f50550b16add65",
     "bin": "opencdi.exe",
     "shortcuts": [
         [
