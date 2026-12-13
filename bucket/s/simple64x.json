@@ -1,10 +1,10 @@
 {
-    "version": "1.0.0",
+    "version": "1.1.0",
     "description": "Nintendo 64 emulator, a Windows fork of simple64 with a game library, per-game settings and live Pak swapping",
     "homepage": "https://github.com/GamesExObscura/simple64X",
     "license": "GPL-3.0-only",
-    "url": "https://github.com/GamesExObscura/simple64X/releases/download/v1.0.0/simple64X-v1.0.0-win64.zip",
-    "hash": "c688b1a653f64d533907a22e840a69e72a4d3799bfdd32a7dc5e2cc5ad3974a9",
+    "url": "https://github.com/GamesExObscura/simple64X/releases/download/v1.1.0/simple64X-v1.1.0-win64.zip",
+    "hash": "263c20a71d8f2e6d3ccf8b07bcdcfa1a62cb53a1b91a96e9de739d81429ec1ab",
     "pre_install": [
         "if (!(Test-Path \"$persist_dir\\simple64-gui.ini\")) {",
         "    New-Item \"$dir\\simple64-gui.ini\" -Type File | Out-Null",
