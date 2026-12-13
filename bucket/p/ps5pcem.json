@@ -1,12 +1,12 @@
 {
-    "version": "0.3.6",
+    "version": "0.3.7",
     "description": "Experimental Sony PlayStation 5 emulator",
     "homepage": "https://ps5pcem.com",
     "license": "GPL-3.0-or-later",
     "notes": "Requires a Vulkan 1.2-capable GPU driver and your own decrypted PS5 games. Firmware and system files are not included.",
-    "url": "https://github.com/iStark/PS5PCEM/releases/download/v0.3.6/PS5PCEM-0.3.6-windows-x64-portable.zip",
-    "hash": "194989ac77a3b76c60477b4c102784e9b840a31567b1591c96d3b4ccf0603ac6",
-    "extract_dir": "PS5PCEM-0.3.6-windows-x64-portable",
+    "url": "https://github.com/iStark/PS5PCEM/releases/download/v0.3.7/PS5PCEM-0.3.7-windows-x64-portable.zip",
+    "hash": "019c30d18523596dec07b010e72f6a08e7f3456725a3f26b791c3b3d3bd2ef87",
+    "extract_dir": "PS5PCEM-0.3.7-windows-x64-portable",
     "pre_install": [
         "if (!(Test-Path \"$persist_dir\\ps5pcem.ini\")) {",
         "    New-Item \"$dir\\ps5pcem.ini\" -Type File | Out-Null",
