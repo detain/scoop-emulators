@@ -1,11 +1,11 @@
 {
-    "version": "1434-20261208-f4558c4",
+    "version": "1452-20261213-d04509a",
     "description": "Multi-console emulator for Sega Genesis/CD/32X, Master System, Game Gear, NES, SNES, Game Boy/GBA and PC Engine (development version)",
     "homepage": "https://github.com/jsgroth/jgenesis",
     "license": "GPL-3.0-only",
     "notes": "Development builds come from GitHub Actions artifacts (via nightly.link), which expire after about 90 days.",
     "url": "https://nightly.link/jsgroth/jgenesis/workflows/rust/master/windows-x86_64-exe.zip",
-    "hash": "5f7a0f641bc6e972ab766b93ed4afff3934b58beaf9a4bab3df6cb71093b31e4",
+    "hash": "b2fb25eda02e64baf5ab3f275b0e640c6933db1db902f567c8f733ce81f26425",
     "pre_install": [
         "Get-ChildItem \"$dir\\jgenesis-*-windows-x86_64.zip\" | ForEach-Object {",
         "    Expand-ZipArchive $_.FullName $dir -Removal",
