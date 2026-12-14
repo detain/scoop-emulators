@@ -1,17 +1,17 @@
 {
-    "version": "0.1.0-alpha.10",
+    "version": "0.1.0-alpha.11",
     "description": "Sega Genesis/Mega Drive, Sega CD, Master System, Game Gear and SG-1000 emulator",
     "homepage": "https://pixel-clover.github.io/sandopolis/",
     "license": "MIT",
     "notes": "Sega CD requires BIOS files (e.g. bios_CD_U.bin) in a \"bios\" folder beside sandopolis.cfg.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/pixel-clover/sandopolis/releases/download/v0.1.0-alpha.10/sandopolis-windows-x86_64.zip",
-            "hash": "f8328d75534cec3c269ec2a20ea38849116edb92461f0eade3d1a8da7e7c8476"
+            "url": "https://github.com/pixel-clover/sandopolis/releases/download/v0.1.0-alpha.11/sandopolis-windows-x86_64.zip",
+            "hash": "cac60ac3f16d8dbfb3a4bcc011d989c9350ef41ae2dd74e4d363d39b4f18b633"
         },
         "arm64": {
-            "url": "https://github.com/pixel-clover/sandopolis/releases/download/v0.1.0-alpha.10/sandopolis-windows-aarch64.zip",
-            "hash": "887b4573ae2368090cc166b2a99b7c24a2a10f7b975b546807bc1d8a807afb9c"
+            "url": "https://github.com/pixel-clover/sandopolis/releases/download/v0.1.0-alpha.11/sandopolis-windows-aarch64.zip",
+            "hash": "16964b92e713e2186e7a988c2c01a6ef8a33c175926c5c39e89c9b38755f6cac"
         }
     },
     "bin": "sandopolis.exe",
