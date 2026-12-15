@@ -1,11 +1,11 @@
 {
-    "version": "58-20261209-2a808cb",
+    "version": "59-20261214-662486c",
     "description": "Apple 1 emulator (development version)",
     "homepage": "https://github.com/habib256/POM1",
     "license": "GPL-3.0-only",
     "notes": "Development builds come from GitHub Actions artifacts (via nightly.link), which expire about 90 days after the last successful build.",
     "url": "https://nightly.link/habib256/POM1/workflows/release/main/POM1-Windows-zip.zip",
-    "hash": "77082699e1983064aefa2d2ac7dd654b951953bf52257e6d1e839419c2e3b362",
+    "hash": "d4f24daed0d4d18a66a883161695f347c6b0fc99ff43c9a58da09eeb41f0e00e",
     "pre_install": [
         "Get-ChildItem \"$dir\\POM1-Windows-*.zip\" | ForEach-Object {",
         "    Expand-7zipArchive $_.FullName $dir -Removal",
