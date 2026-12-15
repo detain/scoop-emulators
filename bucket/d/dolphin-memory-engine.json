@@ -1,10 +1,10 @@
 {
-    "version": "2026.12.10",
+    "version": "2026.12.15",
     "description": "RAM search and editing tool for games running in the Dolphin GameCube/Wii emulator",
     "homepage": "https://github.com/aldelaro5/dolphin-memory-engine",
     "license": "MIT",
-    "url": "https://github.com/aldelaro5/dolphin-memory-engine/releases/download/2026.12.10/dolphin-memory-engine-2026.12.10-windows-amd64.zip",
-    "hash": "96e050cd0718b257742a5bf88413983c8206415de401e90ea26dee487d716162",
+    "url": "https://github.com/aldelaro5/dolphin-memory-engine/releases/download/2026.12.15/dolphin-memory-engine-2026.12.15-windows-amd64.zip",
+    "hash": "1fb189aaad5e0ad38a4c19583932be7db2f2bc0f9411cf9dc7bd3aa6a03f6d9f",
     "pre_install": [
         "'portable.txt', 'settings.ini' | ForEach-Object {",
         "    if (!(Test-Path \"$persist_dir\\$_\")) {",
