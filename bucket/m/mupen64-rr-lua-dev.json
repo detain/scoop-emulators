@@ -1,5 +1,5 @@
 {
-    "version": "122-20261213-df8372e",
+    "version": "124-20261215-a40a327",
     "description": "Nintendo 64 emulator for TASing with re-recording and Lua scripting (Mupen64-RR) (development version)",
     "homepage": "https://mupen64.com/",
     "license": "GPL-2.0-or-later",
@@ -10,11 +10,11 @@
     "architecture": {
         "64bit": {
             "url": "https://nightly.link/mupen64/mupen64-rr-lua/workflows/build-nightly/main/mupen-release-nightly-windows-x64.zip",
-            "hash": "f3d98307bf170b3a6fe602adb709ead3a339e9a612d7001f486c02cc08e9dbd1"
+            "hash": "27e5065850cfe95edfb63f2d823fb30c4695696ef5096b79a76fafff2e25b941"
         },
         "32bit": {
             "url": "https://nightly.link/mupen64/mupen64-rr-lua/workflows/build-nightly/main/mupen-release-nightly-windows-x86.zip",
-            "hash": "84dd77a30de1f0b6525e4de9b2555b14dda3f5df0d178625d159fe1d5dbc410f"
+            "hash": "e5c365bf457ee95e1a9518eb529a040a00e09f4a7ef32385ae40716045825b25"
         }
     },
     "bin": [
