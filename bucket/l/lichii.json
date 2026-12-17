@@ -1,5 +1,5 @@
 {
-    "version": "650",
+    "version": "715",
     "description": "Nintendo Switch and Switch 2 emulator (fork of Eglantine/Eden/yuzu)",
     "homepage": "https://github.com/zortos293/Lichii",
     "license": "GPL-3.0-or-later",
@@ -7,8 +7,8 @@
     "suggest": {
         "Microsoft Visual C++ Runtime 2022": "extras/vcredist2022"
     },
-    "url": "https://github.com/zortos293/Lichii/releases/download/build-650/lichii-windows-x86_64.zip",
-    "hash": "87ae2f2aaae294a5b2dda3a5eacdc5df49281f6997f497b4fbdbc448cf6177d6",
+    "url": "https://github.com/zortos293/Lichii/releases/download/build-715/lichii-windows-x86_64.zip",
+    "hash": "d552cf1a26d2f2e95db5f72becfc1fd4b26f7add0535a13d2d9e548057913f5f",
     "pre_install": "Remove-Item \"$dir\\vc_redist.x64.exe\" -Force -ErrorAction SilentlyContinue",
     "bin": [
         "lichii.exe",
