@@ -1,5 +1,5 @@
 {
-    "version": "1.9.0",
+    "version": "1.9.1",
     "description": "Commodore 64, 128, VIC-20 and CBM-II emulator written in Scala",
     "homepage": "https://github.com/abbruzze/kernal64",
     "license": "MIT",
@@ -7,8 +7,8 @@
     "suggest": {
         "JDK": "java/openjdk"
     },
-    "url": "https://github.com/abbruzze/kernal64/releases/download/v1.9.0/kernal64-dist.zip",
-    "hash": "36d79591028a04362ff436cf7eee067922f7e480816db4cf2dee3efea9503896",
+    "url": "https://github.com/abbruzze/kernal64/releases/download/v1.9.1/kernal64-dist.zip",
+    "hash": "6c035b6b06ba2b956f9ee84894406d5db48cbc0351a39cfc4d7fb45d7c24c9c7",
     "pre_install": "Expand-7zipArchive \"$dir\\kernal64_install.zip\" \"$dir\" -ExtractDir 'kernal64' -Removal",
     "bin": [
         [
