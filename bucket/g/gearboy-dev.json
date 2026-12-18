@@ -1,17 +1,17 @@
 {
-    "version": "3.8.23-22-gcff9ab3",
+    "version": "3.8.23-23-g31ab377",
     "description": "Nintendo Game Boy / Game Boy Color emulator and debugger (development version)",
     "homepage": "https://github.com/drhelius/Gearboy",
     "license": "GPL-3.0-or-later",
     "notes": "Development builds come from GitHub Actions artifacts (via nightly.link), which expire after about 90 days.",
     "architecture": {
         "64bit": {
-            "url": "https://nightly.link/drhelius/Gearboy/workflows/gearboy/master/Gearboy-3.8.23-22-gcff9ab3-desktop-windows-x64.zip",
-            "hash": "73eeab22cdc82a531ae67e8ff46933a828f0e6818d9c6784448b73ec136db00c"
+            "url": "https://nightly.link/drhelius/Gearboy/workflows/gearboy/master/Gearboy-3.8.23-23-g31ab377-desktop-windows-x64.zip",
+            "hash": "b8def2ae79cf65b85113eb165f554a88231c638c784d3d3fe4e68feafed0ec2a"
         },
         "arm64": {
-            "url": "https://nightly.link/drhelius/Gearboy/workflows/gearboy/master/Gearboy-3.8.23-22-gcff9ab3-desktop-windows-arm64.zip",
-            "hash": "22dd734b6ba56597f7c1f087120a439891cc968e78d43c85780e9b77fe5fa609"
+            "url": "https://nightly.link/drhelius/Gearboy/workflows/gearboy/master/Gearboy-3.8.23-23-g31ab377-desktop-windows-arm64.zip",
+            "hash": "e31387c33b43a9b4dc1837ae491a06be6d6cb8d5016e7ea2c3223d0b4cac1bb4"
         }
     },
     "pre_install": [
