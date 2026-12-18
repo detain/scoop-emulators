@@ -1,5 +1,5 @@
 {
-    "version": "2717-20261217-947e534",
+    "version": "2726-20261218-7c7b3fe",
     "description": "Commodore Amiga (OCS/ECS/AGA) cycle-driven emulator written in Rust (development version)",
     "homepage": "https://github.com/CopperlineHQ/Copperline",
     "license": "GPL-3.0-or-later",
@@ -10,11 +10,11 @@
     "architecture": {
         "64bit": {
             "url": "https://nightly.link/CopperlineHQ/Copperline/workflows/windows/main/copperline-windows-x64.zip",
-            "hash": "367cb2b313857a992e1b35c27baae901e51658a6094e12f3959114a184524169"
+            "hash": "7a3c10582ea300554f69876b45d8321cede3a8089fed48a6104d96433be23d0d"
         },
         "arm64": {
             "url": "https://nightly.link/CopperlineHQ/Copperline/workflows/windows/main/copperline-windows-arm64.zip",
-            "hash": "389555e0ddf5b6bd5daccabe30b69e9ae98f5fdbd4a94678d5c53f02b99a5366"
+            "hash": "5b5738e8362325bf2c5018d5cb6f9026f5dcb2ea8b9c25588cc769addb0b3637"
         }
     },
     "pre_install": [
