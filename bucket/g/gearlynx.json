@@ -1,17 +1,17 @@
 {
-    "version": "1.2.41",
+    "version": "1.2.42",
     "description": "Atari Lynx emulator, debugger and embedded MCP server",
     "homepage": "https://github.com/drhelius/Gearlynx",
     "license": "GPL-3.0-only",
     "notes": "Gearlynx requires an Atari Lynx BIOS (lynxboot.img); load it from the Emulator menu.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/drhelius/Gearlynx/releases/download/1.2.41/Gearlynx-1.2.41-desktop-windows-x64.zip",
-            "hash": "0e5c1ad1aceca8a864cb8de35b4dfadec08a3ec4a0c8bad3c941cbf125036d9c"
+            "url": "https://github.com/drhelius/Gearlynx/releases/download/1.2.42/Gearlynx-1.2.42-desktop-windows-x64.zip",
+            "hash": "37f28022836aea5e97bf65301fac7e38cdff738f915a3e6b93b8ffccfd3fb7df"
         },
         "arm64": {
-            "url": "https://github.com/drhelius/Gearlynx/releases/download/1.2.41/Gearlynx-1.2.41-desktop-windows-arm64.zip",
-            "hash": "ac14c51f00db21041263346a22592cef90b833a8555aa753590732dd0e15a1fc"
+            "url": "https://github.com/drhelius/Gearlynx/releases/download/1.2.42/Gearlynx-1.2.42-desktop-windows-arm64.zip",
+            "hash": "691f721396c3be59c9122fe2077cec1e211da4584cf5bb55527c1f4084c059bb"
         }
     },
     "pre_install": [
