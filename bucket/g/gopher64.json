@@ -1,16 +1,16 @@
 {
-    "version": "1.2.4",
+    "version": "1.2.6",
     "description": "Nintendo 64 emulator focused on accuracy and compatibility",
     "homepage": "https://github.com/gopher64/gopher64",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/gopher64/gopher64/releases/download/v1.2.4/gopher64-windows-x86_64.exe#/gopher64.exe",
-            "hash": "fb73db8e3f532b68c6fce0a0171f3683cb1899659664c683e50e59729d9ecb8f"
+            "url": "https://github.com/gopher64/gopher64/releases/download/v1.2.6/gopher64-windows-x86_64.exe#/gopher64.exe",
+            "hash": "ce3cd47c52aab8da86188b31928e185780665482300092b3bf09f61e19700709"
         },
         "arm64": {
-            "url": "https://github.com/gopher64/gopher64/releases/download/v1.2.4/gopher64-windows-aarch64.exe#/gopher64.exe",
-            "hash": "1b356e2baa3cdbb6075627baac9ecf18b98e090e5531b824eb68e3d0aaf9d3e7"
+            "url": "https://github.com/gopher64/gopher64/releases/download/v1.2.6/gopher64-windows-aarch64.exe#/gopher64.exe",
+            "hash": "ce44c07f0dcd045eec9b00a0e1c836cd30a293ca30663a7bae5918c9013b8669"
         }
     },
     "bin": "gopher64.exe",
