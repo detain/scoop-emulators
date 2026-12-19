@@ -1,5 +1,5 @@
 {
-    "version": "1.91",
+    "version": "2.00",
     "description": "Frontend for MAME and other emulators, designed for arcade cabinets",
     "homepage": "https://malafe.net/",
     "license": {
@@ -7,9 +7,9 @@
         "url": "https://malafe.net/download.html"
     },
     "notes": "MaLa 1.9x is the final 1.x line (aimed at Windows XP and older); see mala-dev for the MaLa 2.0 beta for Windows 10/11.",
-    "url": "https://github.com/DrLoader/MaLa-Releases/releases/download/v1.91/MaLa_1.91_b68.zip",
-    "hash": "0e7728da176ad453743d24d86cf3f3ef0d8bec8e2e8d99581619c1bbe2254b5f",
-    "extract_dir": "MaLa_1.91_b68",
+    "url": "https://github.com/DrLoader/MaLa-Releases/releases/download/v2.00/MaLa_2.00_b970.zip",
+    "hash": "20cd0b2f17d2af0eccc79c9407324dc73783182ea466a7127589c63f217ac2e5",
+    "extract_dir": "MaLa_2.00_b970",
     "pre_install": [
         "Get-ChildItem $dir -Directory | Where-Object { $_.Name -match '^MaLa\\d' } | Select-Object -First 1 | ForEach-Object {",
         "    Get-ChildItem $_.FullName | Move-Item -Destination $dir -Force",
