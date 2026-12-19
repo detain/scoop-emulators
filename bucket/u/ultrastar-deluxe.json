@@ -1,10 +1,10 @@
 {
-    "version": "2026.12.0",
+    "version": "2026.12.1",
     "description": "Free and open source karaoke singing game inspired by Sony SingStar",
     "homepage": "https://usdx.eu",
     "license": "GPL-2.0-or-later",
-    "url": "https://github.com/UltraStar-Deluxe/USDX/releases/download/v2026.12.0/UltraStarDeluxe-windows-portable-2026.12.0.zip",
-    "hash": "8cacb28b1ee67671c9fa419500d0b85fc1df82f3cb936c38918b3d41df85cd9d",
+    "url": "https://github.com/UltraStar-Deluxe/USDX/releases/download/v2026.12.1/UltraStarDeluxe-windows-portable-2026.12.1.zip",
+    "hash": "a60ebf3cb0d425af1c9dabb32c321b98a96383912adc8c7f66660fda06cb8cde",
     "pre_install": [
         "if (!(Test-Path \"$persist_dir\\config.ini\")) {",
         "    New-Item \"$dir\\config.ini\" -Type File | Out-Null",
