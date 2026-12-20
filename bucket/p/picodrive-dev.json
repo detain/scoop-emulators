@@ -1,5 +1,5 @@
 {
-    "version": "898-20261219-8f2fd5d",
+    "version": "903-20261220-be3bce4",
     "description": "Sega Mega Drive/Genesis, Mega CD, 32X and Master System emulator (development version)",
     "homepage": "https://github.com/irixxxx/picodrive",
     "license": {
@@ -8,7 +8,7 @@
     },
     "notes": "Development builds come from GitHub Actions artifacts via nightly.link; artifacts expire after ~90 days.",
     "url": "https://nightly.link/irixxxx/picodrive/workflows/ci/master/Win32.zip",
-    "hash": "539ce242421cefa23db6e451766e6bc52fef065ff6da17c5719040bddf378da9",
+    "hash": "7436ca9a1ba94e9c1e43433c20247807389f5fa9872a58f5a247852f628b582c",
     "pre_install": [
         "Get-ChildItem \"$dir\\PicoDrive-win32-*.zip\" | ForEach-Object {",
         "    Expand-7zipArchive -Path $_.FullName -DestinationPath \"$dir\" -Removal",
