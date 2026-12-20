@@ -1,5 +1,5 @@
 {
-    "version": "4703-808b2d5",
+    "version": "4709-4d2eb57",
     "description": "PlayStation Vita emulator (dev)",
     "homepage": "https://vita3k.org",
     "license": "GPL-2.0-only",
@@ -9,11 +9,11 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/Vita3K/Vita3K/releases/download/continuous/windows-latest.zip",
-            "hash": "2c08187a41f14ada38c9382d9289744a16f3e90dd0813221826ca6c79ce013af"
+            "hash": "f86d1b128724a3d832fdda006e864e1c637cd664af1fb579430f894fd9a4ea99"
         },
         "arm64": {
             "url": "https://github.com/Vita3K/Vita3K/releases/download/continuous/windows-arm64-latest.zip",
-            "hash": "d465a83b082e8a2e3858922933d9c09f23ed25f70b8c24001c7dbe81fbd71bd7"
+            "hash": "f5cc2d4628a72b65f87609069da798a8b35cfcbf9fa90e3f7c57a15279b1ac0e"
         }
     },
     "pre_install": [
