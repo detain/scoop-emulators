@@ -1,17 +1,17 @@
 {
-    "version": "1.8.3-4-g7f0966c",
+    "version": "1.8.3-5-g822b7da",
     "description": "ColecoVision emulator and debugger (development version)",
     "homepage": "https://github.com/drhelius/Gearcoleco",
     "license": "GPL-3.0-or-later",
     "notes": "Development builds come from GitHub Actions artifacts (via nightly.link), which expire after about 90 days.",
     "architecture": {
         "64bit": {
-            "url": "https://nightly.link/drhelius/Gearcoleco/workflows/gearcoleco/main/Gearcoleco-1.8.3-4-g7f0966c-desktop-windows-x64.zip",
-            "hash": "bfb3b93dccdde21e817edbffe7a2c6bb53d82fcc2f39458cbc1f893750c87d7a"
+            "url": "https://nightly.link/drhelius/Gearcoleco/workflows/gearcoleco/main/Gearcoleco-1.8.3-5-g822b7da-desktop-windows-x64.zip",
+            "hash": "df587a4161d69b06c3839c4f74e9d77ba8ca60fec7cbe751d6737e42d3bf571d"
         },
         "arm64": {
-            "url": "https://nightly.link/drhelius/Gearcoleco/workflows/gearcoleco/main/Gearcoleco-1.8.3-4-g7f0966c-desktop-windows-arm64.zip",
-            "hash": "fc8cccfaf6880d3f9bc75af018b62cc7fcfd0a67d373beb7342d676ab11c9a18"
+            "url": "https://nightly.link/drhelius/Gearcoleco/workflows/gearcoleco/main/Gearcoleco-1.8.3-5-g822b7da-desktop-windows-arm64.zip",
+            "hash": "5afab3caf25b35a1cf69a8ed178835bf0bc65017db9a450a3731a52de28437a7"
         }
     },
     "pre_install": [
