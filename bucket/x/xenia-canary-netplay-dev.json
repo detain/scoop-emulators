@@ -1,11 +1,11 @@
 {
-    "version": "731-20261219-6122a87",
+    "version": "732-20261220-ff2c197",
     "description": "Microsoft Xbox 360 emulator (Xenia Canary fork with online multiplayer) (development version)",
     "homepage": "https://github.com/AdrianCassar/xenia-canary",
     "license": "BSD-3-Clause",
     "notes": "Development builds come from GitHub Actions artifacts (via nightly.link), which expire after ~90 days without new commits.",
     "url": "https://nightly.link/AdrianCassar/xenia-canary/workflows/Orchestrator/netplay_canary_experimental/xenia_canary_netplay_windows.zip",
-    "hash": "5818deb821ffdb95d52165dda38c55dec4bb55f58ef0c6f562df4737bab0a4e1",
+    "hash": "5f7d8a61f6765b57243101deea86747b8789636ecea295ad4630ef03f331fc66",
     "pre_install": [
         "if (!(Test-Path \"$persist_dir\\portable.txt\")) {",
         "    New-Item \"$dir\\portable.txt\" -Type File | Out-Null",
