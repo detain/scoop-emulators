@@ -1,15 +1,15 @@
 {
-    "version": "2.4.2",
+    "version": "2.5.0",
     "description": "ZX-Poly (multi-CPU ZX Spectrum clone) and ZX Spectrum 128 emulator",
     "homepage": "https://github.com/raydac/zxpoly",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/raydac/zxpoly/releases/download/2.4.2/zxpoly-emul-2.4.2-windows-amd64-jdk.zip",
-            "hash": "77d6bf2454fbcdeab49ec0d8e02feab3a352f9fb160f1a0f6c6bc4e61b329bf5"
+            "url": "https://github.com/raydac/zxpoly/releases/download/2.5.0/zxpoly-emul-2.5.0-windows-amd64-jdk.zip",
+            "hash": "d4c5575e79300e9b9ef2a5f8a1460aeee1f896b7ee3832a83e24c4596b69f1be"
         }
     },
-    "extract_dir": "zxpoly-emul-2.4.2",
+    "extract_dir": "zxpoly-emul-2.5.0",
     "bin": "zxpoly.exe",
     "shortcuts": [
         [
