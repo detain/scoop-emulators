@@ -1,10 +1,10 @@
 {
-    "version": "6.0",
+    "version": "6.0.1",
     "description": "Arcade emulator, a MAME fork with reduced input lag and fixes for shoot 'em ups",
     "homepage": "https://shmupmame.wordpress.com/",
     "license": "GPL-2.0-or-later",
-    "url": "https://storage.googleapis.com/stormoid.xyz/shmupmame/shmupmame_6.0_win64.7z",
-    "hash": "433fba422834138e624f57e715d4f937adf2139cccaed5d86dcac5f1f9b88610",
+    "url": "https://storage.googleapis.com/stormoid.xyz/shmupmame/shmupmame_6.0.1_win64.7z",
+    "hash": "64c0371c85539a865a17981bf46593b32edd253136162ed8c0abe0c1df4af587",
     "pre_install": "Rename-Item \"$dir\\shmupmame_$version.exe\" 'shmupmame.exe'",
     "bin": "shmupmame.exe",
     "shortcuts": [
