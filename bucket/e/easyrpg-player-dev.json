@@ -1,17 +1,17 @@
 {
-    "version": "20261215-g79bf7b0",
+    "version": "20261221-g71e5e58",
     "description": "RPG Maker 2000/2003 game interpreter (development version)",
     "homepage": "https://easyrpg.org/player/",
     "license": "GPL-3.0-or-later",
     "notes": "Continuous builds from the EasyRPG Jenkins CI (https://ci.easyrpg.org).",
     "architecture": {
         "64bit": {
-            "url": "https://ci.easyrpg.org/job/player-win64/2015/artifact/bin/easyrpg_windows_x64.zip",
-            "hash": "5a8534518a59d6ea4cd73bde1c3687e4a5ab9d1f07d40c4e91c9571ab0283453"
+            "url": "https://ci.easyrpg.org/job/player-win64/2017/artifact/bin/easyrpg_windows_x64.zip",
+            "hash": "d8c0b5017d61fcc548a4373f769d5533d66e4e1d1cb16cc2efeafc6cf14d2221"
         },
         "32bit": {
-            "url": "https://ci.easyrpg.org/job/player-win32/2070/artifact/bin/easyrpg_windows.zip",
-            "hash": "8ee8fae555c0d9d765822a42d7912df5d33a627e0505ffa15dab05d79179643b"
+            "url": "https://ci.easyrpg.org/job/player-win32/2072/artifact/bin/easyrpg_windows.zip",
+            "hash": "edb11909dd98c9537db017ed380eafd9daea862936b047d05b89429578d8e3c2"
         }
     },
     "bin": [
