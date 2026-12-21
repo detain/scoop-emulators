@@ -1,53 +1,53 @@
 {
-    "version": "20261219-gf541b67a9d",
+    "version": "20261221-gee991203d4",
     "description": "Simulation game based upon Transport Tycoon Deluxe (development version)",
     "homepage": "https://www.openttd.org/",
     "license": "GPL-2.0-or-later",
     "architecture": {
         "64bit": {
             "url": [
-                "https://cdn.openttd.org/openttd-nightlies/2026/20261219-master-gf541b67a9d/openttd-20261219-master-gf541b67a9d-windows-win64.zip",
+                "https://cdn.openttd.org/openttd-nightlies/2026/20261221-master-gee991203d4/openttd-20261221-master-gee991203d4-windows-win64.zip",
                 "https://cdn.openttd.org/opengfx-releases/8.0/opengfx-8.0-all.zip",
                 "https://cdn.openttd.org/opensfx-releases/1.0.3/opensfx-1.0.3-all.zip",
                 "https://cdn.openttd.org/openmsx-releases/0.4.2/openmsx-0.4.2-all.zip"
             ],
             "hash": [
-                "29c16e2c76a5342f8b7bb9b97987ec67b78dd6e70edac165513af230cd735451",
+                "d870b646c89ce0de5ae01eab9fc2f47aba6ffa220140201310d9e1d743a33877",
                 "43a0c1dabf39cb865394f3a6cc36d4da5c10ecfaaf55652043104806810903be",
                 "e0a218b7dd9438e701503b0f84c25a97c1c11b7c2f025323fb19d6db16ef3759",
                 "5a4277a2e62d87f2952ea5020dc20fb2f6ffafdccf9913fbf35ad45ee30ec762"
             ],
-            "extract_dir": "openttd-20261219-master-gf541b67a9d-windows-win64"
+            "extract_dir": "openttd-20261221-master-gee991203d4-windows-win64"
         },
         "32bit": {
             "url": [
-                "https://cdn.openttd.org/openttd-nightlies/2026/20261219-master-gf541b67a9d/openttd-20261219-master-gf541b67a9d-windows-win32.zip",
+                "https://cdn.openttd.org/openttd-nightlies/2026/20261221-master-gee991203d4/openttd-20261221-master-gee991203d4-windows-win32.zip",
                 "https://cdn.openttd.org/opengfx-releases/8.0/opengfx-8.0-all.zip",
                 "https://cdn.openttd.org/opensfx-releases/1.0.3/opensfx-1.0.3-all.zip",
                 "https://cdn.openttd.org/openmsx-releases/0.4.2/openmsx-0.4.2-all.zip"
             ],
             "hash": [
-                "fcd96712e24519e2889f6da7661cabdb3f795505649c46e5d0b7fdc715792d5f",
+                "fdc6bc15b960695e37dea0abefb7928444823c76313060ea7b7f64f5b6ac623f",
                 "43a0c1dabf39cb865394f3a6cc36d4da5c10ecfaaf55652043104806810903be",
                 "e0a218b7dd9438e701503b0f84c25a97c1c11b7c2f025323fb19d6db16ef3759",
                 "5a4277a2e62d87f2952ea5020dc20fb2f6ffafdccf9913fbf35ad45ee30ec762"
             ],
-            "extract_dir": "openttd-20261219-master-gf541b67a9d-windows-win32"
+            "extract_dir": "openttd-20261221-master-gee991203d4-windows-win32"
         },
         "arm64": {
             "url": [
-                "https://cdn.openttd.org/openttd-nightlies/2026/20261219-master-gf541b67a9d/openttd-20261219-master-gf541b67a9d-windows-arm64.zip",
+                "https://cdn.openttd.org/openttd-nightlies/2026/20261221-master-gee991203d4/openttd-20261221-master-gee991203d4-windows-arm64.zip",
                 "https://cdn.openttd.org/opengfx-releases/8.0/opengfx-8.0-all.zip",
                 "https://cdn.openttd.org/opensfx-releases/1.0.3/opensfx-1.0.3-all.zip",
                 "https://cdn.openttd.org/openmsx-releases/0.4.2/openmsx-0.4.2-all.zip"
             ],
             "hash": [
-                "779e5be0ce41ef43dd1ea407b7bfdf3712e74d6e87c6e9139ba7ea54e2d19212",
+                "adbc1789ddc07ba2c72fd5b7476a10767568222f36776d773ad771a1853b952c",
                 "43a0c1dabf39cb865394f3a6cc36d4da5c10ecfaaf55652043104806810903be",
                 "e0a218b7dd9438e701503b0f84c25a97c1c11b7c2f025323fb19d6db16ef3759",
                 "5a4277a2e62d87f2952ea5020dc20fb2f6ffafdccf9913fbf35ad45ee30ec762"
             ],
-            "extract_dir": "openttd-20261219-master-gf541b67a9d-windows-arm64"
+            "extract_dir": "openttd-20261221-master-gee991203d4-windows-arm64"
         }
     },
     "pre_install": "Get-ChildItem \"$dir\\*.tar\" | Move-Item -Destination \"$dir\\baseset\" -Force",
