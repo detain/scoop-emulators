@@ -1,18 +1,18 @@
 {
-    "version": "e11d20ba",
+    "version": "3afde3e2",
     "description": "ScummVM is a program which allows you to run certain classic graphical adventure and role-playing games (nightly build)",
     "homepage": "https://www.scummvm.org/",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "32bit": {
-            "url": "https://buildbot.scummvm.org/dailybuilds/master/windows-x86-master-e11d20ba.zip",
-            "hash": "a7a2991351441cdd848d83222bc6a87dea5f1591f64355cbdfd31663aff565d7",
-            "extract_dir": "windows-x86-master-e11d20ba\\win32dist-mingw"
+            "url": "https://buildbot.scummvm.org/dailybuilds/master/windows-x86-master-3afde3e2.zip",
+            "hash": "bbc5407a79aa6da2f1b65a0ea0c7766f757323a32d24559c1424869b3c54c66d",
+            "extract_dir": "windows-x86-master-3afde3e2\\win32dist-mingw"
         },
         "64bit": {
-            "url": "https://buildbot.scummvm.org/dailybuilds/master/windows-x86-64-master-e11d20ba.zip",
-            "hash": "9d6edcc9b14f55488ddec7f547ed5b459c0960983bfd5e22eac9945d3241214e",
-            "extract_dir": "windows-x86-64-master-e11d20ba\\win32dist-mingw"
+            "url": "https://buildbot.scummvm.org/dailybuilds/master/windows-x86-64-master-3afde3e2.zip",
+            "hash": "b43b10dbf6e4e15a6b61dc50914e132544bdc5407b1997834dbb033431758c55",
+            "extract_dir": "windows-x86-64-master-3afde3e2\\win32dist-mingw"
         }
     },
     "pre_install": [
