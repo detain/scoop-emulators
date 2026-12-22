@@ -1,27 +1,27 @@
 {
-    "version": "4.14",
+    "version": "5.0",
     "description": "Commodore 64 emulator specialised in SID music playback, with HVSC/CGSC and GameBase64 support",
     "homepage": "https://sourceforge.net/projects/jsidplay2/",
     "license": "LGPL-2.0-only",
     "suggest": {
         "JDK": "java/openjdk"
     },
-    "url": "https://downloads.sourceforge.net/project/jsidplay2/jsidplay2/4.14/jsidplay2-4.14-win.zip",
-    "hash": "sha1:d9ece18cebbb5d953779b9edb533110876f51153",
-    "extract_dir": "jsidplay2-4.14-win",
+    "url": "https://downloads.sourceforge.net/project/jsidplay2/jsidplay2/5.0/jsidplay2-5.0-win.zip",
+    "hash": "sha1:b79e2fbc249f5311b32210aeae8265799d853956",
+    "extract_dir": "jsidplay2-5.0-win",
     "bin": [
         [
-            "jsidplay2-4.14.exe",
+            "jsidplay2-5.0.exe",
             "jsidplay2"
         ],
         [
-            "jsidplay2-console-4.14.exe",
+            "jsidplay2-console-5.0.exe",
             "jsidplay2-console"
         ]
     ],
     "shortcuts": [
         [
-            "jsidplay2-4.14.exe",
+            "jsidplay2-5.0.exe",
             "JSIDPlay2"
         ]
     ],
