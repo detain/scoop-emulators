@@ -1,5 +1,5 @@
 {
-    "version": "1163-20261221-d21b516",
+    "version": "1173-20261222-ee37484",
     "description": "Commodore Amiga emulator (development version)",
     "homepage": "https://www.winuae.net",
     "license": "GPL-2.0-only",
@@ -10,7 +10,7 @@
     "architecture": {
         "64bit": {
             "url": "https://nightly.link/tonioni/WinUAE/workflows/build-winuae-binary/master/WinUAE%20x64.zip",
-            "hash": "5164276956171e4d1656e67e03dfc4a591800c712584bdb0a983d6f90bdeb9e7",
+            "hash": "a44ca2837fe533db9f7f08e441808426de422b3dee925a209de43600a0aa0649",
             "bin": [
                 [
                     "winuae64.exe",
@@ -26,7 +26,7 @@
         },
         "32bit": {
             "url": "https://nightly.link/tonioni/WinUAE/workflows/build-winuae-binary/master/WinUAE%2032-bit.zip",
-            "hash": "8870666322238e8aa451334ff96131e11eddaeb1dd6d962ad56720a4ebfaaa3c",
+            "hash": "58a2f492a8175e6030746298531faf8cd57bf597257718fb653fa494c55ae363",
             "bin": [
                 [
                     "winuae.exe",
@@ -42,7 +42,7 @@
         },
         "arm64": {
             "url": "https://nightly.link/tonioni/WinUAE/workflows/build-winuae-binary/master/WinUAE%20ARM64.zip",
-            "hash": "390ae0c281b1449bd9a6194813822bd8a697ed5409805a48d33aa6fdd3415615",
+            "hash": "8918e023308bd2de14e66e8251750551aa026ee7798b635304a6d3fa71a08dea",
             "bin": [
                 [
                     "winuaearm64.exe",
