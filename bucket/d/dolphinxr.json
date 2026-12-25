@@ -1,13 +1,13 @@
 {
-    "version": "0.6.5",
+    "version": "0.6.6",
     "description": "Nintendo GameCube and Wii emulator with VR support (Dolphin VR Redux fork)",
     "homepage": "https://github.com/iChris4/dolphinXR",
     "license": "GPL-2.0-or-later",
     "suggest": {
         "Microsoft Visual C++ Runtime 2022": "extras/vcredist2022"
     },
-    "url": "https://github.com/iChris4/dolphinXR/releases/download/v0.6.5/DolphinVR-Redux-v0.6.5-Windows.zip",
-    "hash": "d575c0e0961123f7ada5799435c11501ec3de693619a149add7bd3c8f928147e",
+    "url": "https://github.com/iChris4/dolphinXR/releases/download/v0.6.6/DolphinVR-Redux-v0.6.6-Windows.zip",
+    "hash": "26cb7648b7ac7d2dac329b76bd1d1b1bd021a720fa3ad7e00cc111181f9a9394",
     "pre_install": [
         "if (!(Test-Path \"$persist_dir\\portable.txt\")) {",
         "    New-Item \"$dir\\portable.txt\" -Type File | Out-Null",
