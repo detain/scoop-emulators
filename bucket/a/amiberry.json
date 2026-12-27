@@ -1,19 +1,19 @@
 {
-    "version": "8.6.0",
+    "version": "8.6.1",
     "description": "Commodore Amiga emulator based on WinUAE",
     "homepage": "https://amiberry.com/",
     "license": "GPL-3.0-only",
     "notes": "Place your Kickstart ROMs in $persist_dir\\ROMs",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/BlitterStudio/amiberry/releases/download/v8.6.0/amiberry-v8.6.0-windows-x64-portable.zip",
-            "hash": "32c29c0e38e50bf15432d781d8db76146eaed299065a6438fc021ef04f9f4c1b",
-            "extract_dir": "amiberry-v8.6.0-windows-x64-portable"
+            "url": "https://github.com/BlitterStudio/amiberry/releases/download/v8.6.1/amiberry-v8.6.1-windows-x64-portable.zip",
+            "hash": "b397b9091efaa16d07561377f6a7d2f30fd9aed3fab92ee0b7890b125441f854",
+            "extract_dir": "amiberry-v8.6.1-windows-x64-portable"
         },
         "arm64": {
-            "url": "https://github.com/BlitterStudio/amiberry/releases/download/v8.6.0/amiberry-v8.6.0-windows-arm64-portable.zip",
-            "hash": "aea7c2a8460201e79af1f7864d8f747250c879751649908f4bc167a2bcc972c1",
-            "extract_dir": "amiberry-v8.6.0-windows-arm64-portable"
+            "url": "https://github.com/BlitterStudio/amiberry/releases/download/v8.6.1/amiberry-v8.6.1-windows-arm64-portable.zip",
+            "hash": "a626a3c769a359689fdb5a59920d4df0ba3a6e639953397877b705e67f9ee44a",
+            "extract_dir": "amiberry-v8.6.1-windows-arm64-portable"
         }
     },
     "bin": "Amiberry.exe",
