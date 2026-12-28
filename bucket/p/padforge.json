@@ -1,5 +1,5 @@
 {
-    "version": "7.0.0",
+    "version": "7.1.0",
     "description": "Controller mapping utility that exposes any input device as virtual Xbox 360, DualShock 4, DirectInput or MIDI controllers",
     "homepage": "https://padforge.org/",
     "license": "CC-BY-NC-SA-4.0",
@@ -9,12 +9,12 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/hifihedgehog/PadForge/releases/download/v7.0.0/PadForge-v7.0.0-win-x64.zip",
-            "hash": "afb8f6901584950fdde3a46dd4c13f153c50c3798515026031ae6d95d2396953"
+            "url": "https://github.com/hifihedgehog/PadForge/releases/download/v7.1.0/PadForge-v7.1.0-win-x64.zip",
+            "hash": "5e7db1bb0e2b7fada61b085516f789ec0de5765fc24313f5dc02912d0ad9b573"
         },
         "arm64": {
-            "url": "https://github.com/hifihedgehog/PadForge/releases/download/v7.0.0/PadForge-v7.0.0-win-arm64.zip",
-            "hash": "ae905f7eda17a3e1c769fd924b54366226ddb9d28a4e11515fab1f09876699ce"
+            "url": "https://github.com/hifihedgehog/PadForge/releases/download/v7.1.0/PadForge-v7.1.0-win-arm64.zip",
+            "hash": "b00a4837cb12f03242c1266d2b028790caa991f6c308bb3107a5b6e84c10fec2"
         }
     },
     "bin": "PadForge.exe",
