@@ -1,11 +1,11 @@
 {
-    "version": "0.21.0",
+    "version": "0.21.1",
     "description": "Commodore 64 SID music player with a modern GUI, based on libsidplayfp",
     "homepage": "https://github.com/bytespiller/sidplaywx",
     "license": "GPL-3.0-or-later",
     "notes": "Settings (settings.xml) are saved to the working directory; launch via the Start Menu shortcut so they are kept in the persisted app folder.",
-    "url": "https://github.com/bytespiller/sidplaywx/releases/download/v0.21.0/sidplaywx-v0.21.0-win64.7z",
-    "hash": "9854c447c031b29d078cf97f1ad1c871308414cdf851d49de623846f57637c01",
+    "url": "https://github.com/bytespiller/sidplaywx/releases/download/v0.21.1/sidplaywx-v0.21.1-win64.7z",
+    "hash": "abcd5ccc44fa3a606fc9def918ba3981c0e92a6e2fa51c50c7be4f6817cd780a",
     "pre_install": [
         "if (!(Test-Path \"$persist_dir\\settings.xml\")) {",
         "    New-Item \"$dir\\settings.xml\" -Type File | Out-Null",
