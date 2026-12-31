@@ -1,10 +1,10 @@
 {
-    "version": "0.4-9b77b68",
+    "version": "0.4-62e9a3a",
     "description": "Sega Model 3 arcade emulator, a Supermodel fork with native Sinden light gun support",
     "homepage": "https://github.com/DirtBagXon/model3emu-code-sinden",
     "license": "GPL-3.0-or-later",
-    "url": "https://github.com/DirtBagXon/model3emu-code-sinden/releases/download/7b78c7d/supermodel-Windows-0.4-9b77b68.zip",
-    "hash": "a56fdf5c77fb28fd502156ed452e761bc225125a3a12b657209cd732f6c21394",
+    "url": "https://github.com/DirtBagXon/model3emu-code-sinden/releases/download/e63dbb7/supermodel-Windows-0.4-62e9a3a.zip",
+    "hash": "3394bba79d1169c7e546763458dc73de1ca365d066f56929ad5af911a23b8c1f",
     "pre_install": [
         "if (!(Test-Path \"$persist_dir\\Config\\Supermodel.ini\")) {",
         "    New-Item \"$dir\\Config\\Supermodel.ini\" -Type File -Force | Out-Null",
