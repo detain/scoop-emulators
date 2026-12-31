@@ -1,5 +1,5 @@
 {
-    "version": "20261226-gc9c53b0",
+    "version": "20261231-gc3d9e03",
     "description": "Sony PlayStation emulator",
     "homepage": "https://github.com/stenzek/duckstation/",
     "license": "GPL-3.0-only",
@@ -11,7 +11,7 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-windows-x64-release.zip",
-            "hash": "ce22b844ac3c90fa26bed5addf9c26e20d3540b71c4e9246a14b6fdc341042fb",
+            "hash": "7b3dba0d8a335329ea61ac8d045a6d63a6eeeb3768cc23519a0726b13f8bbd1c",
             "bin": "duckstation-qt-x64-ReleaseLTCG.exe",
             "shortcuts": [
                 [
@@ -22,7 +22,7 @@
         },
         "arm64": {
             "url": "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-windows-arm64-release.zip",
-            "hash": "8aecf1fc925c16522b21153c4a6030ce34236e0eefc003d1ef1c4f4d73721b05",
+            "hash": "6e0ed8a3ef8e118ddabf2f5537398a257682a8b0682f3dfc1768f259e4539bb8",
             "bin": "duckstation-qt-ARM64-ReleaseLTCG.exe",
             "shortcuts": [
                 [
