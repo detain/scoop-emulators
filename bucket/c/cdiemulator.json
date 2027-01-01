@@ -6,13 +6,13 @@
         "logo:https://consolo.is.cc/images/emuDownloadCenter/hooks/cdiemulator/emulator_logo.jpg",
         "screenshot:https://consolo.is.cc/images/emuDownloadCenter/hooks/cdiemulator/emulator_screen_01.jpg"
     ],
-    "version": "0.5.3-beta10",
+    "version": "0.5.3-beta11",
     "description": "Philips CD-i emulator (time-limited free edition)",
     "homepage": "http://www.cdiemu.org/",
     "license": "Shareware",
     "notes": "The free Limited edition builds stop working on a set date; update to the newest beta when that happens.",
-    "url": "http://www.cdiemu.org/download/cdiemu-0.5.3-beta10.zip",
-    "hash": "f80e6e057197a24df11557e3424deb779899925376c97a69282cf3b7e79af860",
+    "url": "http://www.cdiemu.org/download/cdiemu-0.5.3-beta11.zip",
+    "hash": "b630813125039a2f85ed43aec05aa8bdf4bfae2e877718da445e0b4cf926f3e3",
     "installer": {
         "script": "Get-ChildItem \"$dir\\wcdiemu-v*.exe\" | Rename-Item -NewName 'wcdiemu.exe'"
     },
