@@ -1,17 +1,17 @@
 {
-    "version": "1.9.1",
+    "version": "1.9.2",
     "description": "NEC PC Engine / TurboGrafx-16 / SuperGrafx / PCE CD-ROM2 emulator and debugger",
     "homepage": "https://github.com/drhelius/Geargrafx",
     "license": "GPL-3.0-or-later",
     "notes": "CD-ROM2 games require a System Card BIOS; load it from the Emulator menu.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/drhelius/Geargrafx/releases/download/1.9.1/Geargrafx-1.9.1-desktop-windows-x64.zip",
-            "hash": "c987484e9594d3983d1f0c607eb96bf0494182595715ce9656577cb9b1c9281d"
+            "url": "https://github.com/drhelius/Geargrafx/releases/download/1.9.2/Geargrafx-1.9.2-desktop-windows-x64.zip",
+            "hash": "f3aebe218944b14c16264afd8d940526c1a39167e13b7af6fb511e73c3507834"
         },
         "arm64": {
-            "url": "https://github.com/drhelius/Geargrafx/releases/download/1.9.1/Geargrafx-1.9.1-desktop-windows-arm64.zip",
-            "hash": "9288a2300cec3baa9b8e3e531d08c293a135b92feee71c6c08e68385d71a2d45"
+            "url": "https://github.com/drhelius/Geargrafx/releases/download/1.9.2/Geargrafx-1.9.2-desktop-windows-arm64.zip",
+            "hash": "8355e4dc488291ab12f96e258859b34abc850e0425fd3e8b055fc55b588ecfd8"
         }
     },
     "pre_install": [
