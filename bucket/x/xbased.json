@@ -1,10 +1,10 @@
 {
-    "version": "1.4.13",
+    "version": "1.4.15",
     "description": "Microsoft Xbox emulator with a console-style dashboard",
     "homepage": "https://github.com/crazyriddler/xbased",
     "license": "GPL-3.0-or-later",
-    "url": "https://github.com/crazyriddler/xbased/releases/download/v1.4.13/xbased-1.4.13-windows-x64.zip",
-    "hash": "23262770521ae0b4190247448864930f66b114c40896f4d1cd2b6703da090c38",
+    "url": "https://github.com/crazyriddler/xbased/releases/download/v1.4.15/xbased-1.4.15-windows-x64.zip",
+    "hash": "66bd2fc68cbdaabbdf4989ca9e98e18bf6a193310d9a14878b4253dd3560926e",
     "pre_install": [
         "if (!(Test-Path \"$persist_dir\\xbased.ini\")) {",
         "    New-Item \"$dir\\xbased.ini\" -Type File | Out-Null",
