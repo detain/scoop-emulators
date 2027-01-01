@@ -1,17 +1,17 @@
 {
-    "version": "1.8.3",
+    "version": "1.8.4",
     "description": "ColecoVision emulator and debugger",
     "homepage": "https://github.com/drhelius/Gearcoleco",
     "license": "GPL-3.0-or-later",
     "notes": "Gearcoleco requires a ColecoVision BIOS (colecovision.rom); load it from the Emulator menu.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/drhelius/Gearcoleco/releases/download/1.8.3/Gearcoleco-1.8.3-desktop-windows-x64.zip",
-            "hash": "6ebde410412fc4cb5a87976f4de8a60ec072d1ad7b00fff475ad4d939f16b1ee"
+            "url": "https://github.com/drhelius/Gearcoleco/releases/download/1.8.4/Gearcoleco-1.8.4-desktop-windows-x64.zip",
+            "hash": "175c4df5fa605659dba3024d9dee3c26f4da2a6718e4306bdf96adb793696543"
         },
         "arm64": {
-            "url": "https://github.com/drhelius/Gearcoleco/releases/download/1.8.3/Gearcoleco-1.8.3-desktop-windows-arm64.zip",
-            "hash": "79535a45fcc6a6f82b158c6b6e36944fc4d32ede6dffa0d72ea6c91655c3f256"
+            "url": "https://github.com/drhelius/Gearcoleco/releases/download/1.8.4/Gearcoleco-1.8.4-desktop-windows-arm64.zip",
+            "hash": "c0eace63f16cecc575d0e41df92a3cda1d8ab0ddd85a05e4798387e33a5c74a5"
         }
     },
     "pre_install": [
