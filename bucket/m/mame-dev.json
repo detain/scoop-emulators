@@ -1,5 +1,5 @@
 {
-    "version": "43369-20270101-ef3d323",
+    "version": "43373-20270102-a0748c3",
     "description": "Arcade machine emulator (development version)",
     "homepage": "https://www.mamedev.org/",
     "license": "GPL-2.0-or-later",
@@ -10,12 +10,12 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://nightly.link/mamedev/mame/actions/runs/53202357088/mame-windows-gcc-x64-ef3d3237a0db82edac5eb73a81db2c0d32a115c3.zip",
-            "hash": "fed4b40108800d1e142b67198bd7412bab11dd05a237abdfd5cdea4af1f18330"
+            "url": "https://nightly.link/mamedev/mame/actions/runs/53243300859/mame-windows-gcc-x64-a0748c32975b462af947cf19588c40a3b03acc77.zip",
+            "hash": "9a407f9be6b33c4b830e428804e26ad0d418ddece326d6604b7a8242560b7e96"
         },
         "arm64": {
-            "url": "https://nightly.link/mamedev/mame/actions/runs/53202357088/mame-windows-clang-arm64-ef3d3237a0db82edac5eb73a81db2c0d32a115c3.zip",
-            "hash": "2139cb90bf89546383621cb29be174c62d1db82b6f69522d2976368e379c5291"
+            "url": "https://nightly.link/mamedev/mame/actions/runs/53243300859/mame-windows-clang-arm64-a0748c32975b462af947cf19588c40a3b03acc77.zip",
+            "hash": "3ba99a16681caa9d985f7fb788fe3837f3ea6523efa4c632416d5fad9f8faece"
         }
     },
     "bin": [
