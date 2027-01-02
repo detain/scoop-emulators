@@ -1,5 +1,5 @@
 {
-    "version": "888-20270101-be67f16",
+    "version": "889-20270102-b1865e5",
     "description": "Arcade machine emulator (MAME) with an integrated Windows GUI front-end (development version)",
     "homepage": "https://messui.1emulation.com/",
     "license": "GPL-2.0-or-later",
@@ -7,8 +7,8 @@
         "Development builds come from GitHub Actions artifacts of Robbbert/mameui (via nightly.link), which expire about 14 days after the build.",
         "The artifact contains only mameui.exe (no plugins, language, hash or artwork files)."
     ],
-    "url": "https://nightly.link/Robbbert/mameui/actions/runs/53087665572/mameui-windows-gcc-be67f16919884a5fb847b5c326de924cad36ab87.zip",
-    "hash": "db3c6e684161a79b31b7cbdf9eee9db150ac27729cf8773afb0162f1d1b9da83",
+    "url": "https://nightly.link/Robbbert/mameui/actions/runs/53225807825/mameui-windows-gcc-b1865e5c21e0fcb880fb3379dee25bb9acdce260.zip",
+    "hash": "7aa1003a47d49d7df0556844691fcf8675c23bd4798785d82737023eca22bb0c",
     "bin": [
         [
             "mameui.exe",
